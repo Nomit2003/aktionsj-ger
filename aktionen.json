@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-01T07:32+01:00",
+ "updated": "2026-12-02T07:15+01:00",
  "stores": {
   "volg": {
    "ok": true,
    "count": 25,
-   "updated": "2026-12-01"
+   "updated": "2026-12-02"
   },
   "denner": {
    "ok": true,
    "count": 35,
-   "updated": "2026-12-01"
+   "updated": "2026-12-02"
   },
   "lidl": {
    "ok": true,
    "count": 236,
-   "updated": "2026-12-01"
+   "updated": "2026-12-02"
   },
   "aldi": {
    "ok": true,
    "count": 189,
-   "updated": "2026-12-01"
+   "updated": "2026-12-02"
   }
  },
  "offers": [
@@ -32,7 +32,7 @@
    "discount": 29,
    "validFrom": "2026-12-02",
    "validTo": "2026-12-05",
-   "image": "https://www.volg.ch/fileadmin/_processed_/3/2/csm_promo_78041_de_3385c61012.jpg",
+   "image": "https://www.volg.ch/fileadmin/_processed_/3/2/csm_promo_78041_de_a73aad5570.jpg",
    "url": "https://www.volg.ch/sortiment/wochenaktionen/",
    "cat": null
   },
@@ -45,7 +45,7 @@
    "discount": 30,
    "validFrom": "2026-12-02",
    "validTo": "2026-12-05",
-   "image": "https://www.volg.ch/fileadmin/_processed_/0/d/csm_promo_78071_de_b328eebd30.jpg",
+   "image": "https://www.volg.ch/fileadmin/_processed_/0/d/csm_promo_78071_de_1e8a334a1a.jpg",
    "url": "https://www.volg.ch/sortiment/wochenaktionen/",
    "cat": null
   },
@@ -58,7 +58,7 @@
    "discount": 19,
    "validFrom": "2026-12-02",
    "validTo": "2026-12-05",
-   "image": "https://www.volg.ch/fileadmin/_processed_/f/d/csm_promo_78050_de_6ac7c2428e.jpg",
+   "image": "https://www.volg.ch/fileadmin/_processed_/f/d/csm_promo_78050_de_830e1455c5.jpg",
    "url": "https://www.volg.ch/sortiment/wochenaktionen/",
    "cat": null
   },
@@ -71,7 +71,7 @@
    "discount": 25,
    "validFrom": "2026-12-02",
    "validTo": "2026-12-05",
-   "image": "https://www.volg.ch/fileadmin/_processed_/2/8/csm_promo_78084_de_3a9b82f031.jpg",
+   "image": "https://www.volg.ch/fileadmin/_processed_/2/8/csm_promo_78084_de_1009b84520.jpg",
    "url": "https://www.volg.ch/sortiment/wochenaktionen/",
    "cat": null
   },
@@ -84,7 +84,7 @@
    "discount": 20,
    "validFrom": "2026-12-02",
    "validTo": "2026-12-05",
-   "image": "https://www.volg.ch/fileadmin/_processed_/e/c/csm_promo_78056_de_39f3a67f23.jpg",
+   "image": "https://www.volg.ch/fileadmin/_processed_/e/c/csm_promo_78056_de_df99840736.jpg",
    "url": "https://www.volg.ch/sortiment/wochenaktionen/",
    "cat": null
   },
@@ -97,7 +97,7 @@
    "discount": 22,
    "validFrom": "2026-12-02",
    "validTo": "2026-12-05",
-   "image": "https://www.volg.ch/fileadmin/_processed_/7/d/csm_promo_78000_de_c1f99bc21d.jpg",
+   "image": "https://www.volg.ch/fileadmin/_processed_/7/d/csm_promo_78000_de_ca0cf549f4.jpg",
    "url": "https://www.volg.ch/sortiment/wochenaktionen/",
    "cat": null
   },
@@ -110,7 +110,7 @@
    "discount": 31,
    "validFrom": "2026-12-02",
    "validTo": "2026-12-05",
-   "image": "https://www.volg.ch/fileadmin/_processed_/6/2/csm_promo_78003_de_53bfa566fb.jpg",
+   "image": "https://www.volg.ch/fileadmin/_processed_/6/2/csm_promo_78003_de_314aa98644.jpg",
    "url": "https://www.volg.ch/sortiment/wochenaktionen/",
    "cat": null
   },
@@ -123,7 +123,7 @@
    "discount": 40,
    "validFrom": "2026-11-30",
    "validTo": "2026-12-05",
-   "image": "https://www.volg.ch/fileadmin/_processed_/e/b/csm_promo_77958_de_8028406388.jpg",
+   "image": "https://www.volg.ch/fileadmin/_processed_/e/b/csm_promo_77958_de_db94abccf9.jpg",
    "url": "https://www.volg.ch/sortiment/wochenaktionen/",
    "cat": null
   },
@@ -136,7 +136,7 @@
    "discount": 31,
    "validFrom": "2026-11-30",
    "validTo": "2026-12-05",
-   "image": "https://www.volg.ch/fileadmin/_processed_/7/3/csm_promo_77969_de_6ba1d9fa48.jpg",
+   "image": "https://www.volg.ch/fileadmin/_processed_/7/3/csm_promo_77969_de_f4e644555c.jpg",
    "url": "https://www.volg.ch/sortiment/wochenaktionen/",
    "cat": null
   },
@@ -149,7 +149,7 @@
    "discount": 40,
    "validFrom": "2026-11-30",
    "validTo": "2026-12-05",
-   "image": "https://www.volg.ch/fileadmin/_processed_/0/d/csm_promo_77972_de_a2d47ab5bc.jpg",
+   "image": "https://www.volg.ch/fileadmin/_processed_/0/d/csm_promo_77972_de_4a2008ee95.jpg",
    "url": "https://www.volg.ch/sortiment/wochenaktionen/",
    "cat": null
   },
@@ -162,7 +162,7 @@
    "discount": 20,
    "validFrom": "2026-11-30",
    "validTo": "2026-12-05",
-   "image": "https://www.volg.ch/fileadmin/_processed_/0/d/csm_promo_77941_de_fd081bf160.jpg",
+   "image": "https://www.volg.ch/fileadmin/_processed_/0/d/csm_promo_77941_de_98f9d83a28.jpg",
    "url": "https://www.volg.ch/sortiment/wochenaktionen/",
    "cat": null
   },
@@ -175,7 +175,7 @@
    "discount": 20,
    "validFrom": "2026-11-30",
    "validTo": "2026-12-05",
-   "image": "https://www.volg.ch/fileadmin/_processed_/6/3/csm_promo_77944_de_b92e775efb.jpg",
+   "image": "https://www.volg.ch/fileadmin/_processed_/6/3/csm_promo_77944_de_8ebd841f79.jpg",
    "url": "https://www.volg.ch/sortiment/wochenaktionen/",
    "cat": null
   },
@@ -188,7 +188,7 @@
    "discount": 27,
    "validFrom": "2026-11-30",
    "validTo": "2026-12-05",
-   "image": "https://www.volg.ch/fileadmin/_processed_/c/3/csm_promo_77998_de_cc74285fe7.jpg",
+   "image": "https://www.volg.ch/fileadmin/_processed_/c/3/csm_promo_77998_de_ea50f36b6d.jpg",
    "url": "https://www.volg.ch/sortiment/wochenaktionen/",
    "cat": null
   },
@@ -201,7 +201,7 @@
    "discount": 34,
    "validFrom": "2026-11-30",
    "validTo": "2026-12-05",
-   "image": "https://www.volg.ch/fileadmin/_processed_/b/4/csm_promo_77978_de_3014b31b33.jpg",
+   "image": "https://www.volg.ch/fileadmin/_processed_/b/4/csm_promo_77978_de_ef9ebd940c.jpg",
    "url": "https://www.volg.ch/sortiment/wochenaktionen/",
    "cat": null
   },
@@ -214,7 +214,7 @@
    "discount": 21,
    "validFrom": "2026-11-30",
    "validTo": "2026-12-05",
-   "image": "https://www.volg.ch/fileadmin/_processed_/b/5/csm_promo_78077_de_c5f19b189d.jpg",
+   "image": "https://www.volg.ch/fileadmin/_processed_/b/5/csm_promo_78077_de_84df9ebc15.jpg",
    "url": "https://www.volg.ch/sortiment/wochenaktionen/",
    "cat": null
   },
@@ -227,7 +227,7 @@
    "discount": 20,
    "validFrom": "2026-11-30",
    "validTo": "2026-12-05",
-   "image": "https://www.volg.ch/fileadmin/_processed_/2/4/csm_promo_77921_de_47a98985f5.jpg",
+   "image": "https://www.volg.ch/fileadmin/_processed_/2/4/csm_promo_77921_de_cd0154987f.jpg",
    "url": "https://www.volg.ch/sortiment/wochenaktionen/",
    "cat": null
   },
@@ -240,7 +240,7 @@
    "discount": 21,
    "validFrom": "2026-11-30",
    "validTo": "2026-12-05",
-   "image": "https://www.volg.ch/fileadmin/_processed_/8/8/csm_promo_77924_de_6f722407ea.jpg",
+   "image": "https://www.volg.ch/fileadmin/_processed_/8/8/csm_promo_77924_de_7a20a290eb.jpg",
    "url": "https://www.volg.ch/sortiment/wochenaktionen/",
    "cat": null
   },
@@ -920,10 +920,10 @@
    "store": "lidl",
    "title": "Avocado",
    "size": "Herkunft: Chile, Südafrika, Peru Pro Stück",
-   "price": 1.09,
+   "price": 0.99,
    "regular": 1.29,
-   "discount": 16,
-   "validFrom": "2026-11-26",
+   "discount": 23,
+   "validFrom": "2026-12-02",
    "validTo": "2026-12-02",
    "image": "https://imgproxy-retcat.assets.schwarz/OXDZnzmHcqsXcOVpOND5hOZ9sMmkspi4Dp0Bvfv3Eos/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS84RjEzQkJDNjRFQTRDOERBM0U4QkVEOTQ/3MkRERDBCMDM3QjM1ODVFRDAwNzA3RjRCQ0VDNjhCQzkyQjI2M0EyLnBuZw.png",
    "url": "https://www.lidl.ch/p/de-CH/avocado/p10062486",
@@ -3941,7 +3941,7 @@
    "discount": null,
    "validFrom": "2026-11-26",
    "validTo": "2026-12-02",
-   "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/e90266bd-0178-4437-b370-3850ca8891eb/GlasHeissluftfritteuse",
+   "image": "https://dm.emea.cms.aldi.cx/is/content/aldiprodeu/brandsymbol-grey_new-2",
    "url": "https://www.aldi-suisse.ch/de/produkt/ambiano-glas-heissluftfritteuse-000000000000755299",
    "cat": null
   },
@@ -4318,7 +4318,7 @@
    "discount": null,
    "validFrom": "2026-11-26",
    "validTo": "2026-12-02",
-   "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/e4674c28-84db-442e-ba20-7318e8d5fd7b/Singer%20Nhmaschine",
+   "image": "https://dm.emea.cms.aldi.cx/is/content/aldiprodeu/brandsymbol-grey_new-2",
    "url": "https://www.aldi-suisse.ch/de/produkt/singer-singer-naehmaschine-000000000000751492",
    "cat": null
   },
@@ -5501,7 +5501,7 @@
    "discount": null,
    "validFrom": "2026-11-30",
    "validTo": "2026-12-06",
-   "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/18207cea-5042-4663-a1ac-44c31304e836/DamenHerrenLammfellfinken",
+   "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/66f3e01e-4128-4439-b4af-705a8950e858/DamenHerrenLammfellfinken",
    "url": "https://www.aldi-suisse.ch/de/produkt/up2fashion-exclusive-damen-herren-lammfellfinken-000000000000747313",
    "cat": null
   },
@@ -5690,8 +5690,8 @@
   {
    "store": "aldi",
    "title": "THOMY Sauce Tartare",
-   "size": "360 g (CHF 1.39/100 g)",
-   "price": 4.99,
+   "size": "360 g (CHF 1.25/100 g)",
+   "price": 4.49,
    "regular": null,
    "discount": null,
    "validFrom": "2026-12-03",
@@ -5703,8 +5703,8 @@
   {
    "store": "aldi",
    "title": "THOMY Mayo mit Senf",
-   "size": "530 g (CHF 11.30/1 kg)",
-   "price": 5.99,
+   "size": "530 g (CHF 8.47/1 kg)",
+   "price": 4.49,
    "regular": null,
    "discount": null,
    "validFrom": "2026-12-03",
@@ -6086,7 +6086,7 @@
    "discount": null,
    "validFrom": "2026-12-03",
    "validTo": "2026-12-09",
-   "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/ceeb8a6a-a6dc-42ff-b023-90bf4da5ed9f/Weihnachtsaufbewahrung",
+   "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/060a0850-c818-4a0c-81fc-32ae2a924051/Weihnachtsaufbewahrung",
    "url": "https://www.aldi-suisse.ch/de/produkt/home-creation-weihnachtsaufbewahrung-000000000000749844",
    "cat": null
   },
@@ -6164,7 +6164,7 @@
    "discount": null,
    "validFrom": "2026-12-03",
    "validTo": "2026-12-09",
-   "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/ce73fa95-b962-481c-9e42-271ffe0964b1/LEDWeihnachtsbaumspitze",
+   "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/bf15b3a0-3cc6-4107-9c9c-b2fbe9a6ed37/LEDWeihnachtsbaumspitze",
    "url": "https://www.aldi-suisse.ch/de/produkt/home-creation-led-weihnachtsbaumspitze-000000000000753861",
    "cat": null
   },
@@ -6190,7 +6190,7 @@
    "discount": null,
    "validFrom": "2026-12-03",
    "validTo": "2026-12-09",
-   "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/16165c79-eb00-4ba6-88b1-7241161f6f5c/Kabellose%20Christbaumkerzen",
+   "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/17933488-f16b-4cba-901f-314a86efaf52/Kabellose%20Christbaumkerzen",
    "url": "https://www.aldi-suisse.ch/de/produkt/home-creation-kabellose-christbaumkerzen-000000000000756429",
    "cat": null
   },
@@ -6216,7 +6216,7 @@
    "discount": null,
    "validFrom": "2026-12-03",
    "validTo": "2026-12-09",
-   "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/36f31efe-539c-484d-80b6-acda1370fe86/Christbaumkugeln",
+   "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/3d8ae8ea-c864-44f1-8fa8-205372ee01ce/Christbaumkugeln",
    "url": "https://www.aldi-suisse.ch/de/produkt/home-creation-christbaumkugeln-000000000000757609",
    "cat": null
   },
@@ -6242,7 +6242,7 @@
    "discount": null,
    "validFrom": "2026-12-03",
    "validTo": "2026-12-09",
-   "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/8d82d265-8c20-42d5-88bf-2eb9113b0f5d/Design%20Duschkopf",
+   "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/311b2c50-94e0-4702-87b4-437810bc61da/Design%20Duschkopf",
    "url": "https://www.aldi-suisse.ch/de/produkt/home-creation-design-duschkopf-000000000000760638",
    "cat": null
   },
@@ -6255,7 +6255,7 @@
    "discount": null,
    "validFrom": "2026-12-03",
    "validTo": "2026-12-09",
-   "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/0de936b7-bd34-4e1a-8012-2c55fbf4124d/Brauseschlauch",
+   "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/ddd33d60-6176-48ee-ad38-c0abc93cfd0d/Brauseschlauch",
    "url": "https://www.aldi-suisse.ch/de/produkt/home-creation-brauseschlauch-000000000000761045",
    "cat": null
   },
@@ -6268,7 +6268,7 @@
    "discount": null,
    "validFrom": "2026-12-03",
    "validTo": "2026-12-09",
-   "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/ebb0f775-ff4e-4544-84c7-79de21671abc/Premium%20Wrmflasche",
+   "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/3c8b8ced-2ab2-4a03-bd6f-12a0fe923f4c/Premium%20Wrmflasche",
    "url": "https://www.aldi-suisse.ch/de/produkt/home-creation-premium-waermflasche-000000000000761507",
    "cat": null
   },
@@ -6281,7 +6281,7 @@
    "discount": null,
    "validFrom": "2026-12-03",
    "validTo": "2026-12-09",
-   "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/2fa1f1c9-0bd8-4e79-8422-a34c81e580dd/Energizer%20Knopfzellen",
+   "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/a588f6e4-62db-4d11-ba1f-26f06b78b357/Energizer%20Knopfzellen",
    "url": "https://www.aldi-suisse.ch/de/produkt/energizer-energizer-knopfzellen-000000000000761566",
    "cat": null
   },
@@ -6294,7 +6294,7 @@
    "discount": null,
    "validFrom": "2026-12-03",
    "validTo": "2026-12-09",
-   "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/ae2b8445-5471-43c3-812e-dfce3da306b0/LEDWeihnachtskranz%20mit%20Figur",
+   "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/c4432aa1-873b-4722-9d0b-4554a65bdf40/LEDWeihnachtskranz%20mit%20Figur",
    "url": "https://www.aldi-suisse.ch/de/produkt/home-creation-led-weihnachtskranz-mit-figur-000000000000764100",
    "cat": null
   },
@@ -6307,7 +6307,7 @@
    "discount": null,
    "validFrom": "2026-12-03",
    "validTo": "2026-12-09",
-   "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/7128abba-bf30-4fb0-aa17-eea76d894c22/Aktivittsbcher%20Weihnachten",
+   "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/599fd0dd-211c-4316-9c22-26c8cb0cf2c7/Aktivittsbcher%20Weihnachten",
    "url": "https://www.aldi-suisse.ch/de/produkt/no-brand-aktivitaetsbuecher-weihnachten-000000000000764573",
    "cat": null
   },
