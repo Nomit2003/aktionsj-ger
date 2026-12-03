@@ -1,19 +1,19 @@
 {
-"updated": "2026-12-02",
+"updated": "2026-12-03",
 "stores": {
 "volg": {
 "count": 48,
-"updated": "2026-12-02",
+"updated": "2026-12-03",
 "source": "Normalpreise aus den Wochenaktionen (statt-Preis)"
 },
 "lidl": {
 "count": 103,
-"updated": "2026-12-02",
+"updated": "2026-12-03",
 "source": "Normalpreise aus den Wochenaktionen (statt-Preis)"
 },
 "denner": {
-"count": 62,
-"updated": "2026-12-02",
+"count": 86,
+"updated": "2026-12-03",
 "source": "Normalpreise aus den Wochenaktionen (statt-Preis)"
 },
 "aldi": {
@@ -23244,6 +23244,14 @@
 },
 {
 "store": "denner",
+"title": "Arctic Fish atlantisches Lachsrückenfilet",
+"size": "kaltgeräuchert, in Scheiben, Norwegen, 150 g",
+"price": 11.6,
+"date": "2026-12-03",
+"src": "statt"
+},
+{
+"store": "denner",
 "title": "Baumnüsse",
 "size": "Frankreich, 500 g",
 "price": 2.95,
@@ -23268,6 +23276,14 @@
 },
 {
 "store": "denner",
+"title": "Bohnen",
+"size": "Herkunft siehe Verpackung, 500 g",
+"price": 2.3,
+"date": "2026-12-03",
+"src": "statt"
+},
+{
+"store": "denner",
 "title": "Broccoli",
 "size": "Spanien/Italien, per kg",
 "price": 4.0,
@@ -23280,6 +23296,14 @@
 "size": "Xmas, 427 g",
 "price": 29.95,
 "date": "2026-11-25",
+"src": "statt"
+},
+{
+"store": "denner",
+"title": "Caprice des Dieux",
+"size": "Weichkäse, 300 g",
+"price": 6.75,
+"date": "2026-12-03",
 "src": "statt"
 },
 {
@@ -23396,6 +23420,14 @@
 },
 {
 "store": "denner",
+"title": "Denner Doraden Royal",
+"size": "Türkei/Griechenland, 2 x ca. 320 g, per 100 g",
+"price": 1.79,
+"date": "2026-12-03",
+"src": "statt"
+},
+{
+"store": "denner",
 "title": "Denner Frühstücksspeck",
 "size": "geschnitten, Schweiz, 3 x 200 g",
 "price": 11.8,
@@ -23408,6 +23440,14 @@
 "size": "Schwein, zum Backen, 600 g",
 "price": 15.9,
 "date": "2026-11-25",
+"src": "statt"
+},
+{
+"store": "denner",
+"title": "Denner Kochspeck",
+"size": "geräuchert, Schweiz, ca. 800 g, per 100 g",
+"price": 1.49,
+"date": "2026-12-03",
 "src": "statt"
 },
 {
@@ -23428,10 +23468,34 @@
 },
 {
 "store": "denner",
+"title": "Denner Lammnierstück",
+"size": "nature, Australien/Neuseeland/Uruguay/Vereinigtes Königreich, ca. 400 g, per 100 g",
+"price": 3.69,
+"date": "2026-12-03",
+"src": "statt"
+},
+{
+"store": "denner",
+"title": "Denner Pouletbrust",
+"size": "ca. 500 g, per 100 g",
+"price": 2.25,
+"date": "2026-12-03",
+"src": "statt"
+},
+{
+"store": "denner",
 "title": "Denner Pouletbrustgeschnetzeltes",
 "size": "Ungarn, 2 x 250 g",
 "price": 8.0,
 "date": "2026-12-02",
+"src": "statt"
+},
+{
+"store": "denner",
+"title": "Denner Pouletunterschenkel",
+"size": "ca. 1,5 kg, per 100 g",
+"price": 0.85,
+"date": "2026-12-03",
 "src": "statt"
 },
 {
@@ -23460,6 +23524,14 @@
 },
 {
 "store": "denner",
+"title": "Eisbergsalat",
+"size": "Herkunft siehe Verpackung, 1 Stück",
+"price": 1.5,
+"date": "2026-12-03",
+"src": "statt"
+},
+{
+"store": "denner",
 "title": "El Pozo Tapas-Mix",
 "size": "Jamón Serrano, Chorizo, Salchichón, geschnitten, Spanien, 120 g",
 "price": 9.9,
@@ -23472,6 +23544,14 @@
 "size": "2025",
 "price": 94.8,
 "date": "2026-12-02",
+"src": "statt"
+},
+{
+"store": "denner",
+"title": "Epicuro Salice Salentino DOP Aged in Oak",
+"size": "2024",
+"price": 71.7,
+"date": "2026-12-03",
 "src": "statt"
 },
 {
@@ -23500,6 +23580,14 @@
 },
 {
 "store": "denner",
+"title": "Feldschlösschen Bier Original",
+"size": "24 x 50 cl",
+"price": 46.0,
+"date": "2026-12-03",
+"src": "statt"
+},
+{
+"store": "denner",
 "title": "Fürstenländer Nuss-Schinkli",
 "size": "Schwein, Schweiz, ca. 900 g, per 100 g",
 "price": 2.15,
@@ -23520,6 +23608,22 @@
 "size": "geschnitten, geschnitten, Uruguay/Paraguay, 100 g",
 "price": 7.8,
 "date": "2026-12-02",
+"src": "statt"
+},
+{
+"store": "denner",
+"title": "Hakle Toilettenpapier Sagenhafte Sauberkeit Blau",
+"size": "3-lagig, 30 x 150 Blatt",
+"price": 33.15,
+"date": "2026-12-03",
+"src": "statt"
+},
+{
+"store": "denner",
+"title": "Hakle Toilettenpapier Sagenhafte Sauberkeit Weiss",
+"size": "3-lagig, 30 x 150 Blatt",
+"price": 33.15,
+"date": "2026-12-03",
 "src": "statt"
 },
 {
@@ -23564,6 +23668,14 @@
 },
 {
 "store": "denner",
+"title": "Mmmh Gärtnersalat",
+"size": "servierfertig, Herkunft siehe Verpackung, 250 g",
+"price": 1.6,
+"date": "2026-12-03",
+"src": "statt"
+},
+{
+"store": "denner",
 "title": "Mmmh Nüsslisalat",
 "size": "servierfertig, Herkunft siehe Verpackung, 120 g",
 "price": 3.0,
@@ -23596,10 +23708,34 @@
 },
 {
 "store": "denner",
+"title": "Orangen blond",
+"size": "Spanien, per kg",
+"price": 1.95,
+"date": "2026-12-03",
+"src": "statt"
+},
+{
+"store": "denner",
 "title": "Pane Maggia",
 "size": "360 g",
 "price": 2.95,
 "date": "2026-12-02",
+"src": "statt"
+},
+{
+"store": "denner",
+"title": "Paulaner Spezi",
+"size": "24 x 33 cl",
+"price": 36.0,
+"date": "2026-12-03",
+"src": "statt"
+},
+{
+"store": "denner",
+"title": "Peperoni Kapija",
+"size": "Herkunft siehe Verpackung, 500 g",
+"price": 1.8,
+"date": "2026-12-03",
 "src": "statt"
 },
 {
@@ -23620,10 +23756,34 @@
 },
 {
 "store": "denner",
+"title": "Rapelli Apéro-Pasteten",
+"size": "Schweiz, 290 g",
+"price": 12.95,
+"date": "2026-12-03",
+"src": "statt"
+},
+{
+"store": "denner",
 "title": "Rapelli Hinterschinken Puccini",
 "size": "hauchdünn, Schweiz, 250 g",
 "price": 9.85,
 "date": "2026-11-25",
+"src": "statt"
+},
+{
+"store": "denner",
+"title": "Rapelli Prosciutto cotto Vivaldi",
+"size": "Schweiz, geschnitten, 2 x 160 g",
+"price": 11.3,
+"date": "2026-12-03",
+"src": "statt"
+},
+{
+"store": "denner",
+"title": "Rispentomaten",
+"size": "Spanien, per kg",
+"price": 2.95,
+"date": "2026-12-03",
 "src": "statt"
 },
 {
@@ -23708,6 +23868,14 @@
 },
 {
 "store": "denner",
+"title": "Suttero Salami Camembert",
+"size": "hauchdünn geschnitten, 150 g",
+"price": 8.1,
+"date": "2026-12-03",
+"src": "statt"
+},
+{
+"store": "denner",
 "title": "Suttero Tannenberg Schüblig",
 "size": "4 x 105 g",
 "price": 16.9,
@@ -23716,10 +23884,34 @@
 },
 {
 "store": "denner",
+"title": "Trivento Golden Reserve Malbec",
+"size": "2023",
+"price": 149.7,
+"date": "2026-12-03",
+"src": "statt"
+},
+{
+"store": "denner",
 "title": "Trivento Malbec Reserve",
 "size": "2024",
 "price": 89.7,
 "date": "2026-11-25",
+"src": "statt"
+},
+{
+"store": "denner",
+"title": "Vache d’Automne Cabernet/Syrah Pays d’Oc IGP",
+"size": "2024",
+"price": 71.7,
+"date": "2026-12-03",
+"src": "statt"
+},
+{
+"store": "denner",
+"title": "Vittel Mineralwasser",
+"size": "ohne Kohlensäure, 6 x 1,5 Liter",
+"price": 6.5,
+"date": "2026-12-03",
 "src": "statt"
 },
 {
@@ -23735,7 +23927,7 @@
 "title": "ALESTO Bio Cashewkerne",
 "size": "Pro 200 g 100 g = 1.25",
 "price": 2.89,
-"date": "2026-12-02",
+"date": "2026-12-03",
 "src": "statt"
 },
 {
@@ -23823,7 +24015,7 @@
 "title": "CAPRI SUN Multivitamin",
 "size": "Pro 10 x 0,2 l 1 l = 1.23",
 "price": 4.95,
-"date": "2026-12-02",
+"date": "2026-12-03",
 "src": "statt"
 },
 {
@@ -23871,7 +24063,7 @@
 "title": "CIMAROSA Pinotage",
 "size": "Südafrika – Westkap Pro 0,75 l 1 l = 8.39 Mit Lidl Plus noch mehr sparen",
 "price": 6.99,
-"date": "2026-12-02",
+"date": "2026-12-03",
 "src": "statt"
 },
 {
@@ -23887,7 +24079,7 @@
 "title": "Clementinen",
 "size": "Herkunft: Spanien Pro kg Mit Lidl Plus noch mehr sparen",
 "price": 2.09,
-"date": "2026-12-02",
+"date": "2026-12-03",
 "src": "statt"
 },
 {
@@ -23943,7 +24135,7 @@
 "title": "Dôle Blanche du Valais AOC",
 "size": "Schweiz – Wallis Pro 0.75 l 1 l = 6.12",
 "price": 5.79,
-"date": "2026-12-02",
+"date": "2026-12-03",
 "src": "statt"
 },
 {
@@ -24007,7 +24199,7 @@
 "title": "FISHER'S CHOICE MSC Klieschefilets Müllerin-Art",
 "size": "Herkunft: Nordwestpazifik, Nordostpazifik Pro 200 g 100 g = 1.98",
 "price": 5.49,
-"date": "2026-12-02",
+"date": "2026-12-03",
 "src": "statt"
 },
 {
@@ -24055,7 +24247,7 @@
 "title": "Faustino VII Tempranillo",
 "size": "Spanien – Rioja Pro 0,75 l 1 l = 8.99",
 "price": 8.99,
-"date": "2026-12-02",
+"date": "2026-12-03",
 "src": "statt"
 },
 {
@@ -24063,7 +24255,7 @@
 "title": "GOLDEN SUN Bio Couscous/Bio Bulgur",
 "size": "Pro 500 g 100 g = 0.29",
 "price": 1.85,
-"date": "2026-12-02",
+"date": "2026-12-03",
 "src": "statt"
 },
 {
@@ -24087,7 +24279,7 @@
 "title": "Gurken",
 "size": "Herkunft: Spanien, Marokko Pro Stück",
 "price": 0.99,
-"date": "2026-12-02",
+"date": "2026-12-03",
 "src": "statt"
 },
 {
@@ -24175,7 +24367,7 @@
 "title": "Kiwi",
 "size": "Herkunft: Italien Pro Stück",
 "price": 0.69,
-"date": "2026-12-02",
+"date": "2026-12-03",
 "src": "statt"
 },
 {
@@ -24231,7 +24423,7 @@
 "title": "MÖVENPICK Vanilla Dream/Caramelita",
 "size": "Pro 900 ml 1 l = 10.54",
 "price": 11.95,
-"date": "2026-12-02",
+"date": "2026-12-03",
 "src": "statt"
 },
 {
@@ -24239,7 +24431,7 @@
 "title": "NESCAFÉ Dolce Gusto",
 "size": "Diverse Sorten Kaffeekapseln Pro 30 Stück 1 Stk. = 0.27",
 "price": 11.89,
-"date": "2026-12-02",
+"date": "2026-12-03",
 "src": "statt"
 },
 {
@@ -24303,7 +24495,7 @@
 "title": "Orangen",
 "size": "Herkunft: Spanien Pro kg Mit Lidl Plus noch mehr sparen",
 "price": 1.95,
-"date": "2026-12-02",
+"date": "2026-12-03",
 "src": "statt"
 },
 {
@@ -24343,7 +24535,7 @@
 "title": "QUALITÉ SUISSE Hackbraten zum Selberbacken",
 "size": "Herkunft: Schweiz Pro 600 g 100 g = 0.70",
 "price": 5.99,
-"date": "2026-12-02",
+"date": "2026-12-03",
 "src": "statt"
 },
 {
@@ -24391,7 +24583,7 @@
 "title": "QUALITÉ SUISSE Schweinswürstli",
 "size": "Cura Porc Pro 200 g 100 g = 1.25",
 "price": 2.69,
-"date": "2026-12-02",
+"date": "2026-12-03",
 "src": "statt"
 },
 {
@@ -24415,7 +24607,7 @@
 "title": "QUALITÉ SUISSE Schweizer Nüssli-Salat",
 "size": "Herkunft: Schweiz Pro 150 g 100 g = 1.79",
 "price": 3.95,
-"date": "2026-12-02",
+"date": "2026-12-03",
 "src": "statt"
 },
 {
@@ -24431,7 +24623,7 @@
 "title": "QUALITÉ SUISSE Schweizer Äpfel rot",
 "size": "Herkunft: Schweiz Pro 2,5 kg 1 kg = 1.20",
 "price": 3.95,
-"date": "2026-12-02",
+"date": "2026-12-03",
 "src": "statt"
 },
 {
@@ -24439,7 +24631,7 @@
 "title": "QUALITÉ SUISSE Sunnebrot Terra Natura",
 "size": "Pro 370 g 100 g = 0.27",
 "price": 1.29,
-"date": "2026-12-02",
+"date": "2026-12-03",
 "src": "statt"
 },
 {
@@ -24471,7 +24663,7 @@
 "title": "RAMA Zum Streichen Kochen & Backen",
 "size": "100% natürliche Zutaten Pro 400 g 100 g = 0.80",
 "price": 3.75,
-"date": "2026-12-02",
+"date": "2026-12-03",
 "src": "statt"
 },
 {
@@ -24479,7 +24671,7 @@
 "title": "Romatomaten",
 "size": "Herkunft: Spanien Pro 500 g 100 g = 0.38 Mit Lidl Plus noch mehr sparen",
 "price": 2.45,
-"date": "2026-12-02",
+"date": "2026-12-03",
 "src": "statt"
 },
 {
@@ -24487,7 +24679,7 @@
 "title": "SAN PELLEGRINO Mineralwasser",
 "size": "Mit Kohlensäure Pro 6 x 1,25 l 1 l = 0.53 Einzelflasche = 1.15",
 "price": 6.9,
-"date": "2026-12-02",
+"date": "2026-12-03",
 "src": "statt"
 },
 {
@@ -24503,7 +24695,7 @@
 "title": "Schinken-Käse-Croissant",
 "size": "Pro 95 g 100 g = 1.04",
 "price": 1.49,
-"date": "2026-12-02",
+"date": "2026-12-03",
 "src": "statt"
 },
 {
@@ -24511,7 +24703,7 @@
 "title": "TARGE Single Grain Scotch 12 Jahre",
 "size": "40% Vol. Pro 0,7 l 1 l = 28.56",
 "price": 29.99,
-"date": "2026-12-02",
+"date": "2026-12-03",
 "src": "statt"
 },
 {
@@ -24551,7 +24743,7 @@
 "title": "Vitamin Well",
 "size": "Antioxidant , Reload Pro 500 ml 1 l = 2.98",
 "price": 2.25,
-"date": "2026-12-02",
+"date": "2026-12-03",
 "src": "statt"
 },
 {
@@ -24567,7 +24759,7 @@
 "title": "Agri Natura Rindshackfleisch",
 "size": "350 g",
 "price": 9.5,
-"date": "2026-12-02",
+"date": "2026-12-03",
 "src": "statt"
 },
 {
@@ -24575,7 +24767,7 @@
 "title": "Always",
 "size": "div. Sorten, z.B. ultra secure Night, 16 Stück",
 "price": 4.95,
-"date": "2026-12-02",
+"date": "2026-12-03",
 "src": "statt"
 },
 {
@@ -24583,7 +24775,7 @@
 "title": "Barilla Saucen",
 "size": "div. Sorten, z.B. Basilico, 3 x 400 g",
 "price": 10.8,
-"date": "2026-12-02",
+"date": "2026-12-03",
 "src": "statt"
 },
 {
@@ -24591,7 +24783,7 @@
 "title": "Barilla Teigwaren",
 "size": "div. Sorten, z.B.Spaghetti n.5, 3 x 500 g",
 "price": 8.4,
-"date": "2026-12-02",
+"date": "2026-12-03",
 "src": "statt"
 },
 {
@@ -24615,7 +24807,7 @@
 "title": "Buitoni Piccolinis",
 "size": "Prosciutto Formaggio, 270 g",
 "price": 5.95,
-"date": "2026-12-02",
+"date": "2026-12-03",
 "src": "statt"
 },
 {
@@ -24631,7 +24823,7 @@
 "title": "Chnuspernüssli",
 "size": "Ägypten, Beutel, 300 g",
 "price": 4.5,
-"date": "2026-12-02",
+"date": "2026-12-03",
 "src": "statt"
 },
 {
@@ -24639,7 +24831,7 @@
 "title": "Clementinen",
 "size": "Spanien, per kg",
 "price": 3.2,
-"date": "2026-12-02",
+"date": "2026-12-03",
 "src": "statt"
 },
 {
@@ -24647,7 +24839,7 @@
 "title": "Coca-Cola",
 "size": "6 x 1,5 l",
 "price": 16.5,
-"date": "2026-12-02",
+"date": "2026-12-03",
 "src": "statt"
 },
 {
@@ -24663,7 +24855,7 @@
 "title": "Feldschlösschen Helvetic",
 "size": "Dose, 6 x 33 cl",
 "price": 10.95,
-"date": "2026-12-02",
+"date": "2026-12-03",
 "src": "statt"
 },
 {
@@ -24679,7 +24871,7 @@
 "title": "Felix",
 "size": "div. Sorten, z.B. Original assortiert in Gelee, 24 x 85 g",
 "price": 22.2,
-"date": "2026-12-02",
+"date": "2026-12-03",
 "src": "statt"
 },
 {
@@ -24711,7 +24903,7 @@
 "title": "Hero Ravioli",
 "size": "div. Sorten, z.B. Eierravioli, 2 x 870 g",
 "price": 12.8,
-"date": "2026-12-02",
+"date": "2026-12-03",
 "src": "statt"
 },
 {
@@ -24727,7 +24919,7 @@
 "title": "Jacobs Kaffeekapseln",
 "size": "div. Sorten, z.B. Lungo intenso, 40 Kapseln",
 "price": 16.95,
-"date": "2026-12-02",
+"date": "2026-12-03",
 "src": "statt"
 },
 {
@@ -24743,7 +24935,7 @@
 "title": "Knorr Suppen",
 "size": "div. Sorten, z.B.Fideli mit Fleischkügeli, 2 x 78 g",
 "price": 5.3,
-"date": "2026-12-02",
+"date": "2026-12-03",
 "src": "statt"
 },
 {
@@ -24751,7 +24943,7 @@
 "title": "Lattesso Fit",
 "size": "250 ml",
 "price": 2.75,
-"date": "2026-12-02",
+"date": "2026-12-03",
 "src": "statt"
 },
 {
@@ -24759,7 +24951,7 @@
 "title": "Maga",
 "size": "div. Sorten, z.B.Color Gel, 2 x 18 WG",
 "price": 27.4,
-"date": "2026-12-02",
+"date": "2026-12-03",
 "src": "statt"
 },
 {
@@ -24775,7 +24967,7 @@
 "title": "Nescafé",
 "size": "div. Sorten, z.B. Gold de luxe, 200 g",
 "price": 15.95,
-"date": "2026-12-02",
+"date": "2026-12-03",
 "src": "statt"
 },
 {
@@ -24783,7 +24975,7 @@
 "title": "Oro Selección Solitario Toro DO",
 "size": "Spanien, 75 cl, 2022",
 "price": 13.5,
-"date": "2026-12-02",
+"date": "2026-12-03",
 "src": "statt"
 },
 {
@@ -24807,7 +24999,7 @@
 "title": "Rimuss Blanc Party",
 "size": "70 cl",
 "price": 5.6,
-"date": "2026-12-02",
+"date": "2026-12-03",
 "src": "statt"
 },
 {
@@ -24839,7 +25031,7 @@
 "title": "Suttero Pouletgeschnetzeltes",
 "size": "per 100 g",
 "price": 3.8,
-"date": "2026-12-02",
+"date": "2026-12-03",
 "src": "statt"
 },
 {
@@ -24847,7 +25039,7 @@
 "title": "Tempo",
 "size": "div. Sorten, z.B. Original, 42 x 10 Stück",
 "price": 13.85,
-"date": "2026-12-02",
+"date": "2026-12-03",
 "src": "statt"
 },
 {
@@ -24855,7 +25047,7 @@
 "title": "Tempo WC-Papier",
 "size": "div. Sorten, z.B. Classic, weiss, 3-lagig, 24 Rollen",
 "price": 28.25,
-"date": "2026-12-02",
+"date": "2026-12-03",
 "src": "statt"
 },
 {
@@ -24871,7 +25063,7 @@
 "title": "Toblerone Schokolade",
 "size": "div. Sorten, z.B. Milch, 5 x 100 g",
 "price": 19.75,
-"date": "2026-12-02",
+"date": "2026-12-03",
 "src": "statt"
 },
 {
@@ -24879,7 +25071,7 @@
 "title": "VOLGAZ Demi-sec",
 "size": "Vin Mousseux Suisse, VdP Schweiz, 75 cl",
 "price": 12.95,
-"date": "2026-12-02",
+"date": "2026-12-03",
 "src": "statt"
 },
 {
@@ -24903,7 +25095,7 @@
 "title": "Volg Prussiens",
 "size": "540 g",
 "price": 5.9,
-"date": "2026-12-02",
+"date": "2026-12-03",
 "src": "statt"
 },
 {
@@ -24935,7 +25127,7 @@
 "title": "Züger Mascarpone & Ricotta",
 "size": "div. Sorten, z.B. Mascarpone, 250 g",
 "price": 4.3,
-"date": "2026-12-02",
+"date": "2026-12-03",
 "src": "statt"
 }
 ]
