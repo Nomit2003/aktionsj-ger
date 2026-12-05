@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-04T06:24+01:00",
+ "updated": "2026-12-05T06:15+01:00",
  "stores": {
   "volg": {
    "ok": true,
    "count": 25,
-   "updated": "2026-12-04"
+   "updated": "2026-12-05"
   },
   "denner": {
    "ok": true,
    "count": 30,
-   "updated": "2026-12-04"
+   "updated": "2026-12-05"
   },
   "lidl": {
    "ok": true,
    "count": 105,
-   "updated": "2026-12-04"
+   "updated": "2026-12-05"
   },
   "aldi": {
    "ok": true,
    "count": 261,
-   "updated": "2026-12-04"
+   "updated": "2026-12-05"
   }
  },
  "offers": [
@@ -32,7 +32,7 @@
    "discount": 29,
    "validFrom": "2026-12-02",
    "validTo": "2026-12-05",
-   "image": "https://www.volg.ch/fileadmin/_processed_/3/2/csm_promo_78041_de_b9235fc41c.jpg",
+   "image": "https://www.volg.ch/fileadmin/_processed_/3/2/csm_promo_78041_de_d17fab6600.jpg",
    "url": "https://www.volg.ch/sortiment/wochenaktionen/",
    "cat": null
   },
@@ -45,7 +45,7 @@
    "discount": 30,
    "validFrom": "2026-12-02",
    "validTo": "2026-12-05",
-   "image": "https://www.volg.ch/fileadmin/_processed_/0/d/csm_promo_78071_de_8f7ed0c484.jpg",
+   "image": "https://www.volg.ch/fileadmin/_processed_/0/d/csm_promo_78071_de_17aeff2267.jpg",
    "url": "https://www.volg.ch/sortiment/wochenaktionen/",
    "cat": null
   },
@@ -58,7 +58,7 @@
    "discount": 19,
    "validFrom": "2026-12-02",
    "validTo": "2026-12-05",
-   "image": "https://www.volg.ch/fileadmin/_processed_/f/d/csm_promo_78050_de_5ad264560e.jpg",
+   "image": "https://www.volg.ch/fileadmin/_processed_/f/d/csm_promo_78050_de_8147d517a0.jpg",
    "url": "https://www.volg.ch/sortiment/wochenaktionen/",
    "cat": null
   },
@@ -71,7 +71,7 @@
    "discount": 25,
    "validFrom": "2026-12-02",
    "validTo": "2026-12-05",
-   "image": "https://www.volg.ch/fileadmin/_processed_/2/8/csm_promo_78084_de_85c235c999.jpg",
+   "image": "https://www.volg.ch/fileadmin/_processed_/2/8/csm_promo_78084_de_a78932a135.jpg",
    "url": "https://www.volg.ch/sortiment/wochenaktionen/",
    "cat": null
   },
@@ -84,7 +84,7 @@
    "discount": 20,
    "validFrom": "2026-12-02",
    "validTo": "2026-12-05",
-   "image": "https://www.volg.ch/fileadmin/_processed_/e/c/csm_promo_78056_de_4717d2faa0.jpg",
+   "image": "https://www.volg.ch/fileadmin/_processed_/e/c/csm_promo_78056_de_b53c2c9846.jpg",
    "url": "https://www.volg.ch/sortiment/wochenaktionen/",
    "cat": null
   },
@@ -97,7 +97,7 @@
    "discount": 22,
    "validFrom": "2026-12-02",
    "validTo": "2026-12-05",
-   "image": "https://www.volg.ch/fileadmin/_processed_/7/d/csm_promo_78000_de_51bc166aa5.jpg",
+   "image": "https://www.volg.ch/fileadmin/_processed_/7/d/csm_promo_78000_de_3feef3583a.jpg",
    "url": "https://www.volg.ch/sortiment/wochenaktionen/",
    "cat": null
   },
@@ -110,7 +110,7 @@
    "discount": 31,
    "validFrom": "2026-12-02",
    "validTo": "2026-12-05",
-   "image": "https://www.volg.ch/fileadmin/_processed_/6/2/csm_promo_78003_de_6fa4af7530.jpg",
+   "image": "https://www.volg.ch/fileadmin/_processed_/6/2/csm_promo_78003_de_862fd9ea24.jpg",
    "url": "https://www.volg.ch/sortiment/wochenaktionen/",
    "cat": null
   },
@@ -123,7 +123,7 @@
    "discount": 40,
    "validFrom": "2026-11-30",
    "validTo": "2026-12-05",
-   "image": "https://www.volg.ch/fileadmin/_processed_/e/b/csm_promo_77958_de_388186476f.jpg",
+   "image": "https://www.volg.ch/fileadmin/_processed_/e/b/csm_promo_77958_de_c81396db5b.jpg",
    "url": "https://www.volg.ch/sortiment/wochenaktionen/",
    "cat": null
   },
@@ -136,7 +136,7 @@
    "discount": 31,
    "validFrom": "2026-11-30",
    "validTo": "2026-12-05",
-   "image": "https://www.volg.ch/fileadmin/_processed_/7/3/csm_promo_77969_de_3f86742097.jpg",
+   "image": "https://www.volg.ch/fileadmin/_processed_/7/3/csm_promo_77969_de_def5d64e00.jpg",
    "url": "https://www.volg.ch/sortiment/wochenaktionen/",
    "cat": null
   },
@@ -149,7 +149,7 @@
    "discount": 40,
    "validFrom": "2026-11-30",
    "validTo": "2026-12-05",
-   "image": "https://www.volg.ch/fileadmin/_processed_/0/d/csm_promo_77972_de_0db8855cdd.jpg",
+   "image": "https://www.volg.ch/fileadmin/_processed_/0/d/csm_promo_77972_de_4b78e534f1.jpg",
    "url": "https://www.volg.ch/sortiment/wochenaktionen/",
    "cat": null
   },
@@ -162,7 +162,7 @@
    "discount": 20,
    "validFrom": "2026-11-30",
    "validTo": "2026-12-05",
-   "image": "https://www.volg.ch/fileadmin/_processed_/0/d/csm_promo_77941_de_e22f9ad142.jpg",
+   "image": "https://www.volg.ch/fileadmin/_processed_/0/d/csm_promo_77941_de_a3a6add235.jpg",
    "url": "https://www.volg.ch/sortiment/wochenaktionen/",
    "cat": null
   },
@@ -175,7 +175,7 @@
    "discount": 20,
    "validFrom": "2026-11-30",
    "validTo": "2026-12-05",
-   "image": "https://www.volg.ch/fileadmin/_processed_/6/3/csm_promo_77944_de_5d164690c0.jpg",
+   "image": "https://www.volg.ch/fileadmin/_processed_/6/3/csm_promo_77944_de_b9095daf49.jpg",
    "url": "https://www.volg.ch/sortiment/wochenaktionen/",
    "cat": null
   },
@@ -188,7 +188,7 @@
    "discount": 27,
    "validFrom": "2026-11-30",
    "validTo": "2026-12-05",
-   "image": "https://www.volg.ch/fileadmin/_processed_/c/3/csm_promo_77998_de_e5dcecefcd.jpg",
+   "image": "https://www.volg.ch/fileadmin/_processed_/c/3/csm_promo_77998_de_3bb18924ce.jpg",
    "url": "https://www.volg.ch/sortiment/wochenaktionen/",
    "cat": null
   },
@@ -201,7 +201,7 @@
    "discount": 34,
    "validFrom": "2026-11-30",
    "validTo": "2026-12-05",
-   "image": "https://www.volg.ch/fileadmin/_processed_/b/4/csm_promo_77978_de_0053fe4c18.jpg",
+   "image": "https://www.volg.ch/fileadmin/_processed_/b/4/csm_promo_77978_de_90eed8aa8c.jpg",
    "url": "https://www.volg.ch/sortiment/wochenaktionen/",
    "cat": null
   },
@@ -214,7 +214,7 @@
    "discount": 21,
    "validFrom": "2026-11-30",
    "validTo": "2026-12-05",
-   "image": "https://www.volg.ch/fileadmin/_processed_/b/5/csm_promo_78077_de_770896b647.jpg",
+   "image": "https://www.volg.ch/fileadmin/_processed_/b/5/csm_promo_78077_de_141dfcc48a.jpg",
    "url": "https://www.volg.ch/sortiment/wochenaktionen/",
    "cat": null
   },
@@ -227,7 +227,7 @@
    "discount": 20,
    "validFrom": "2026-11-30",
    "validTo": "2026-12-05",
-   "image": "https://www.volg.ch/fileadmin/_processed_/2/4/csm_promo_77921_de_e5383350d8.jpg",
+   "image": "https://www.volg.ch/fileadmin/_processed_/2/4/csm_promo_77921_de_7ff4cca066.jpg",
    "url": "https://www.volg.ch/sortiment/wochenaktionen/",
    "cat": null
   },
@@ -240,7 +240,7 @@
    "discount": 21,
    "validFrom": "2026-11-30",
    "validTo": "2026-12-05",
-   "image": "https://www.volg.ch/fileadmin/_processed_/8/8/csm_promo_77924_de_028a28c260.jpg",
+   "image": "https://www.volg.ch/fileadmin/_processed_/8/8/csm_promo_77924_de_b54837c664.jpg",
    "url": "https://www.volg.ch/sortiment/wochenaktionen/",
    "cat": null
   },
@@ -3773,15 +3773,15 @@
   },
   {
    "store": "aldi",
-   "title": "AMBIANO Elektrische oder Munddusche",
+   "title": "AMBIANO Elektrische Zahnbürste oder Munddusche",
    "size": "",
    "price": 12.99,
    "regular": null,
    "discount": null,
    "validFrom": "2026-12-03",
    "validTo": "2026-12-09",
-   "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/0b5ed323-20e6-4e55-88c4-547d5adf0ba2/Elektrische%20oder%20Munddusche",
-   "url": "https://www.aldi-suisse.ch/de/produkt/ambiano-elektrische-oder-munddusche-000000000000740405",
+   "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/0b5ed323-20e6-4e55-88c4-547d5adf0ba2/Elektrische%20Zahnbrste%20oder%20Munddusche",
+   "url": "https://www.aldi-suisse.ch/de/produkt/ambiano-elektrische-zahnbuerste-oder-munddusche-000000000000740405",
    "cat": null
   },
   {
@@ -4508,7 +4508,7 @@
    "discount": null,
    "validFrom": "2026-12-07",
    "validTo": "2026-12-13",
-   "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/7950fd92-b4c7-43a9-8eb3-8c80c97dd182/Regular",
+   "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/db2eb601-4bba-49fa-ae6f-38bf3010ba0b/Regular",
    "url": "https://www.aldi-suisse.ch/de/produkt/coca-cola-regular-000000000156849002",
    "cat": null
   },
@@ -4690,7 +4690,7 @@
    "discount": null,
    "validFrom": "2026-12-07",
    "validTo": "2026-12-13",
-   "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/682f5f75-f2f2-4887-99a5-6cf9421bb403/Zero",
+   "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/5b315074-2e40-4d6a-9af0-ce5cf1942535/Zero",
    "url": "https://www.aldi-suisse.ch/de/produkt/coca-cola-zero-000000000357744004",
    "cat": null
   },
@@ -4950,7 +4950,7 @@
    "discount": null,
    "validFrom": "2026-12-07",
    "validTo": "2026-12-13",
-   "image": "https://dm.emea.cms.aldi.cx/is/content/aldiprodeu/brandsymbol-grey_new-2",
+   "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/c8b675f7-6a22-4016-bea4-6d03ad63f817/Geschenkset",
    "url": "https://www.aldi-suisse.ch/de/produkt/no-brand-geschenkset-000000000000718447",
    "cat": null
   },
