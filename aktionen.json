@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-08T06:18+01:00",
+ "updated": "2026-12-09T06:46+01:00",
  "stores": {
   "volg": {
    "ok": true,
    "count": 25,
-   "updated": "2026-12-08"
+   "updated": "2026-12-09"
   },
   "denner": {
    "ok": true,
    "count": 29,
-   "updated": "2026-12-08"
+   "updated": "2026-12-09"
   },
   "lidl": {
    "ok": true,
    "count": 228,
-   "updated": "2026-12-08"
+   "updated": "2026-12-09"
   },
   "aldi": {
    "ok": true,
    "count": 226,
-   "updated": "2026-12-08"
+   "updated": "2026-12-09"
   }
  },
  "offers": [
@@ -32,7 +32,7 @@
    "discount": 31,
    "validFrom": "2026-12-09",
    "validTo": "2026-12-12",
-   "image": "https://www.volg.ch/fileadmin/_processed_/8/c/csm_promo_78235_de_d8eb5a1e23.jpg",
+   "image": "https://www.volg.ch/fileadmin/_processed_/8/c/csm_promo_78235_de_655fb25c20.jpg",
    "url": "https://www.volg.ch/sortiment/wochenaktionen/",
    "cat": null
   },
@@ -45,7 +45,7 @@
    "discount": 20,
    "validFrom": "2026-12-09",
    "validTo": "2026-12-12",
-   "image": "https://www.volg.ch/fileadmin/_processed_/7/e/csm_promo_78209_de_eb651fc010.jpg",
+   "image": "https://www.volg.ch/fileadmin/_processed_/7/e/csm_promo_78209_de_0f087b7f5f.jpg",
    "url": "https://www.volg.ch/sortiment/wochenaktionen/",
    "cat": null
   },
@@ -58,7 +58,7 @@
    "discount": 20,
    "validFrom": "2026-12-09",
    "validTo": "2026-12-12",
-   "image": "https://www.volg.ch/fileadmin/_processed_/9/e/csm_promo_78287_de_90ce3b180c.jpg",
+   "image": "https://www.volg.ch/fileadmin/_processed_/9/e/csm_promo_78287_de_69fc5c402c.jpg",
    "url": "https://www.volg.ch/sortiment/wochenaktionen/",
    "cat": null
   },
@@ -71,7 +71,7 @@
    "discount": 20,
    "validFrom": "2026-12-09",
    "validTo": "2026-12-12",
-   "image": "https://www.volg.ch/fileadmin/_processed_/a/d/csm_promo_78228_de_a43fa36db1.jpg",
+   "image": "https://www.volg.ch/fileadmin/_processed_/a/d/csm_promo_78228_de_e40b022242.jpg",
    "url": "https://www.volg.ch/sortiment/wochenaktionen/",
    "cat": null
   },
@@ -84,7 +84,7 @@
    "discount": 20,
    "validFrom": "2026-12-09",
    "validTo": "2026-12-12",
-   "image": "https://www.volg.ch/fileadmin/_processed_/3/5/csm_promo_78248_de_ff3f2a3350.jpg",
+   "image": "https://www.volg.ch/fileadmin/_processed_/3/5/csm_promo_78248_de_76a3c5269e.jpg",
    "url": "https://www.volg.ch/sortiment/wochenaktionen/",
    "cat": null
   },
@@ -97,7 +97,7 @@
    "discount": 31,
    "validFrom": "2026-12-09",
    "validTo": "2026-12-12",
-   "image": "https://www.volg.ch/fileadmin/_processed_/9/5/csm_promo_78194_de_77a8292980.jpg",
+   "image": "https://www.volg.ch/fileadmin/_processed_/9/5/csm_promo_78194_de_8e045ee38c.jpg",
    "url": "https://www.volg.ch/sortiment/wochenaktionen/",
    "cat": null
   },
@@ -110,7 +110,7 @@
    "discount": 34,
    "validFrom": "2026-12-09",
    "validTo": "2026-12-12",
-   "image": "https://www.volg.ch/fileadmin/_processed_/6/c/csm_promo_78188_de_9f177baa7a.jpg",
+   "image": "https://www.volg.ch/fileadmin/_processed_/6/c/csm_promo_78188_de_fc44c1929f.jpg",
    "url": "https://www.volg.ch/sortiment/wochenaktionen/",
    "cat": null
   },
@@ -123,7 +123,7 @@
    "discount": 33,
    "validFrom": "2026-12-07",
    "validTo": "2026-12-12",
-   "image": "https://www.volg.ch/fileadmin/_processed_/f/2/csm_promo_78157_de_0faf85c5e0.jpg",
+   "image": "https://www.volg.ch/fileadmin/_processed_/f/2/csm_promo_78157_de_6514eabe24.jpg",
    "url": "https://www.volg.ch/sortiment/wochenaktionen/",
    "cat": null
   },
@@ -136,7 +136,7 @@
    "discount": 21,
    "validFrom": "2026-12-07",
    "validTo": "2026-12-12",
-   "image": "https://www.volg.ch/fileadmin/_processed_/f/3/csm_promo_78168_de_0ecc983b8a.jpg",
+   "image": "https://www.volg.ch/fileadmin/_processed_/f/3/csm_promo_78168_de_33c2bcc14f.jpg",
    "url": "https://www.volg.ch/sortiment/wochenaktionen/",
    "cat": null
   },
@@ -149,7 +149,7 @@
    "discount": 20,
    "validFrom": "2026-12-07",
    "validTo": "2026-12-12",
-   "image": "https://www.volg.ch/fileadmin/_processed_/e/0/csm_promo_78174_de_b11d50bbdc.jpg",
+   "image": "https://www.volg.ch/fileadmin/_processed_/e/0/csm_promo_78174_de_4a681cbefa.jpg",
    "url": "https://www.volg.ch/sortiment/wochenaktionen/",
    "cat": null
   },
@@ -162,7 +162,7 @@
    "discount": 20,
    "validFrom": "2026-12-07",
    "validTo": "2026-12-12",
-   "image": "https://www.volg.ch/fileadmin/_processed_/b/7/csm_promo_78164_de_2ed9529271.jpg",
+   "image": "https://www.volg.ch/fileadmin/_processed_/b/7/csm_promo_78164_de_c17732f65b.jpg",
    "url": "https://www.volg.ch/sortiment/wochenaktionen/",
    "cat": null
   },
@@ -175,7 +175,7 @@
    "discount": 23,
    "validFrom": "2026-12-07",
    "validTo": "2026-12-12",
-   "image": "https://www.volg.ch/fileadmin/_processed_/1/d/csm_promo_78266_de_bcf8b355d5.jpg",
+   "image": "https://www.volg.ch/fileadmin/_processed_/1/d/csm_promo_78266_de_13ca879dfc.jpg",
    "url": "https://www.volg.ch/sortiment/wochenaktionen/",
    "cat": null
   },
@@ -188,7 +188,7 @@
    "discount": 35,
    "validFrom": "2026-12-07",
    "validTo": "2026-12-12",
-   "image": "https://www.volg.ch/fileadmin/_processed_/9/b/csm_promo_78182_de_9d732eaf8c.jpg",
+   "image": "https://www.volg.ch/fileadmin/_processed_/9/b/csm_promo_78182_de_2045c840a7.jpg",
    "url": "https://www.volg.ch/sortiment/wochenaktionen/",
    "cat": null
   },
@@ -201,7 +201,7 @@
    "discount": 21,
    "validFrom": "2026-12-07",
    "validTo": "2026-12-12",
-   "image": "https://www.volg.ch/fileadmin/_processed_/e/2/csm_promo_78106_de_3488c3bf65.jpg",
+   "image": "https://www.volg.ch/fileadmin/_processed_/e/2/csm_promo_78106_de_7490c03300.jpg",
    "url": "https://www.volg.ch/sortiment/wochenaktionen/",
    "cat": null
   },
@@ -214,7 +214,7 @@
    "discount": 20,
    "validFrom": "2026-12-07",
    "validTo": "2026-12-12",
-   "image": "https://www.volg.ch/fileadmin/_processed_/e/2/csm_promo_78130_de_fd05896d90.jpg",
+   "image": "https://www.volg.ch/fileadmin/_processed_/e/2/csm_promo_78130_de_a59500b1ab.jpg",
    "url": "https://www.volg.ch/sortiment/wochenaktionen/",
    "cat": null
   },
@@ -227,7 +227,7 @@
    "discount": 20,
    "validFrom": "2026-12-07",
    "validTo": "2026-12-12",
-   "image": "https://www.volg.ch/fileadmin/_processed_/3/1/csm_promo_78113_de_8b56b7cc9e.jpg",
+   "image": "https://www.volg.ch/fileadmin/_processed_/3/1/csm_promo_78113_de_e80a4915a0.jpg",
    "url": "https://www.volg.ch/sortiment/wochenaktionen/",
    "cat": null
   },
@@ -240,7 +240,7 @@
    "discount": 20,
    "validFrom": "2026-12-07",
    "validTo": "2026-12-12",
-   "image": "https://www.volg.ch/fileadmin/_processed_/3/9/csm_promo_78138_de_0934de5934.jpg",
+   "image": "https://www.volg.ch/fileadmin/_processed_/3/9/csm_promo_78138_de_ff6d26e658.jpg",
    "url": "https://www.volg.ch/sortiment/wochenaktionen/",
    "cat": null
   },
@@ -893,7 +893,7 @@
    "discount": 35,
    "validFrom": "2026-12-03",
    "validTo": "2026-12-09",
-   "image": "https://imgproxy-retcat.assets.schwarz/Q1n9Vo3YiSb-usjkUgW2PbSfV3ccMLjah8XJojIg9eA/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS8yNjkwQjg2NzI0REVGMTAxRkJDNjZDNTU/4QkMyRjJGOTUxNjY4ODc2MjQzMzNFODQ1ODQ5QzQzMDhBRDQzQUU1LnBuZw.png",
+   "image": "https://imgproxy-retcat.assets.schwarz/OpLKROlx2jI9f7TRT3CTMwYbfMXnJpSefKHv8V1xM1o/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS85OTc5NjQxRUQ0QjM0Rjg4OUY2Q0JDNkQ/yNUM5OTNFRUYzNTFERkRBOTNGRkVGNjdDOUYxMDMzRjAzMDRGRDYwLnBuZw.png",
    "url": "https://www.lidl.ch/p/de-CH/qualite-suisse-pane-maggia-aktion-nur-im-tessin-gueltig/p10062874",
    "cat": "Food"
   },
@@ -2175,9 +2175,9 @@
    "store": "lidl",
    "title": "Fenchel",
    "size": "Herkunft: Italien Pro kg",
-   "price": 1.49,
+   "price": 1.19,
    "regular": 1.99,
-   "discount": 25,
+   "discount": 40,
    "validFrom": "2026-12-10",
    "validTo": "2026-12-16",
    "image": "https://imgproxy-retcat.assets.schwarz/Ve7Vgs7tTwO5II1WAuE9Ut5Uzbrp4MoslOtFM_nBliE/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS83OTg1QjdDN0ZEN0I2NjYzQUM0OEZCRDg/xOThBQTc1RDAyRkM3RTQ3NzkzQUVDMEUzNzQ2NzJFOTEzRDY3MDE5LnBuZw.png",
@@ -3826,7 +3826,7 @@
    "store": "aldi",
    "title": "THOMY Sauce Tartare",
    "size": "360 g (CHF 1.25/100 g)",
-   "price": 4.99,
+   "price": 4.49,
    "regular": null,
    "discount": null,
    "validFrom": "2026-12-03",
@@ -3839,7 +3839,7 @@
    "store": "aldi",
    "title": "THOMY Mayo mit Senf",
    "size": "530 g (CHF 8.47/1 kg)",
-   "price": 5.99,
+   "price": 4.49,
    "regular": null,
    "discount": null,
    "validFrom": "2026-12-03",
@@ -4611,7 +4611,7 @@
    "discount": null,
    "validFrom": "2026-12-07",
    "validTo": "2026-12-13",
-   "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/f79421d4-ce97-45b5-aeac-a41844b831a1/Prosecco%20DOC%20Magnum",
+   "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/a6a2b6a8-bab8-4c3d-9fa4-cacb72ebf847/Prosecco%20DOC%20Magnum",
    "url": "https://www.aldi-suisse.ch/de/produkt/costellore-prosecco-doc-magnum-000000000000294305",
    "cat": null
   },
@@ -5404,7 +5404,7 @@
    "discount": null,
    "validFrom": "2026-12-07",
    "validTo": "2026-12-13",
-   "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/fe660dd4-12b6-4c89-8a26-b9b0641eee59/Wonderful%20Pistazien%20gesalzen",
+   "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/8a6fada8-7781-4e4f-9f46-108b1533a347/Wonderful%20Pistazien%20gesalzen",
    "url": "https://www.aldi-suisse.ch/de/produkt/no-brand-wonderful-pistazien-gesalzen-000000000739480001",
    "cat": null
   },
@@ -5729,7 +5729,7 @@
    "discount": null,
    "validFrom": "2026-12-07",
    "validTo": "2026-12-13",
-   "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/cd21661b-1655-42c3-beca-94ab4d81646f/Cheese%20Bites%20Nachos",
+   "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/b98a4eef-9d44-47c5-8f73-44f74d026708/Cheese%20Bites%20Nachos",
    "url": "https://www.aldi-suisse.ch/de/produkt/primana-cheese-bites-nachos-000000000760406001",
    "cat": null
   },
@@ -5742,7 +5742,7 @@
    "discount": null,
    "validFrom": "2026-12-07",
    "validTo": "2026-12-13",
-   "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/7df709ac-282d-4b69-a2a9-3a185d1cef85/Cheese%20Bites%20Jalapenos",
+   "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/bcdb0395-4c75-4481-a0e4-d8aa277431d0/Cheese%20Bites%20Jalapenos",
    "url": "https://www.aldi-suisse.ch/de/produkt/primana-cheese-bites-jalapenos-000000000760406002",
    "cat": null
   },
@@ -5755,7 +5755,7 @@
    "discount": null,
    "validFrom": "2026-12-07",
    "validTo": "2026-12-13",
-   "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/295a2ad6-1a94-4e09-8dff-536ce044e245/Cheese%20Bites%20Knoblauch%20Kruter",
+   "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/678410d9-c711-4f56-9b41-af47ec747dfd/Cheese%20Bites%20Knoblauch%20Kruter",
    "url": "https://www.aldi-suisse.ch/de/produkt/primana-cheese-bites-knoblauch-kraeuter-000000000760406003",
    "cat": null
   },
