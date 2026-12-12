@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-11T06:53+01:00",
+ "updated": "2026-12-12T06:42+01:00",
  "stores": {
   "volg": {
    "ok": true,
    "count": 25,
-   "updated": "2026-12-11"
+   "updated": "2026-12-12"
   },
   "denner": {
    "ok": true,
    "count": 30,
-   "updated": "2026-12-11"
+   "updated": "2026-12-12"
   },
   "lidl": {
    "ok": true,
    "count": 136,
-   "updated": "2026-12-11"
+   "updated": "2026-12-12"
   },
   "aldi": {
    "ok": true,
    "count": 302,
-   "updated": "2026-12-11"
+   "updated": "2026-12-12"
   }
  },
  "offers": [
@@ -32,7 +32,7 @@
    "discount": 31,
    "validFrom": "2026-12-09",
    "validTo": "2026-12-12",
-   "image": "https://www.volg.ch/fileadmin/_processed_/8/c/csm_promo_78235_de_966cca633d.jpg",
+   "image": "https://www.volg.ch/fileadmin/_processed_/8/c/csm_promo_78235_de_67b23aeb5f.jpg",
    "url": "https://www.volg.ch/sortiment/wochenaktionen/",
    "cat": null
   },
@@ -45,7 +45,7 @@
    "discount": 20,
    "validFrom": "2026-12-09",
    "validTo": "2026-12-12",
-   "image": "https://www.volg.ch/fileadmin/_processed_/7/e/csm_promo_78209_de_9d742c6894.jpg",
+   "image": "https://www.volg.ch/fileadmin/_processed_/7/e/csm_promo_78209_de_9806d6a552.jpg",
    "url": "https://www.volg.ch/sortiment/wochenaktionen/",
    "cat": null
   },
@@ -58,7 +58,7 @@
    "discount": 20,
    "validFrom": "2026-12-09",
    "validTo": "2026-12-12",
-   "image": "https://www.volg.ch/fileadmin/_processed_/9/e/csm_promo_78287_de_ff91bdd3ab.jpg",
+   "image": "https://www.volg.ch/fileadmin/_processed_/9/e/csm_promo_78287_de_f81e01525b.jpg",
    "url": "https://www.volg.ch/sortiment/wochenaktionen/",
    "cat": null
   },
@@ -71,7 +71,7 @@
    "discount": 20,
    "validFrom": "2026-12-09",
    "validTo": "2026-12-12",
-   "image": "https://www.volg.ch/fileadmin/_processed_/a/d/csm_promo_78228_de_3dedf68669.jpg",
+   "image": "https://www.volg.ch/fileadmin/_processed_/a/d/csm_promo_78228_de_bee5feecbb.jpg",
    "url": "https://www.volg.ch/sortiment/wochenaktionen/",
    "cat": null
   },
@@ -84,7 +84,7 @@
    "discount": 20,
    "validFrom": "2026-12-09",
    "validTo": "2026-12-12",
-   "image": "https://www.volg.ch/fileadmin/_processed_/3/5/csm_promo_78248_de_d7dce6e9dc.jpg",
+   "image": "https://www.volg.ch/fileadmin/_processed_/3/5/csm_promo_78248_de_27f5947d25.jpg",
    "url": "https://www.volg.ch/sortiment/wochenaktionen/",
    "cat": null
   },
@@ -97,7 +97,7 @@
    "discount": 31,
    "validFrom": "2026-12-09",
    "validTo": "2026-12-12",
-   "image": "https://www.volg.ch/fileadmin/_processed_/9/5/csm_promo_78194_de_82f17d512c.jpg",
+   "image": "https://www.volg.ch/fileadmin/_processed_/9/5/csm_promo_78194_de_7cb453c255.jpg",
    "url": "https://www.volg.ch/sortiment/wochenaktionen/",
    "cat": null
   },
@@ -110,7 +110,7 @@
    "discount": 34,
    "validFrom": "2026-12-09",
    "validTo": "2026-12-12",
-   "image": "https://www.volg.ch/fileadmin/_processed_/6/c/csm_promo_78188_de_72525801b7.jpg",
+   "image": "https://www.volg.ch/fileadmin/_processed_/6/c/csm_promo_78188_de_9b5b4e91f9.jpg",
    "url": "https://www.volg.ch/sortiment/wochenaktionen/",
    "cat": null
   },
@@ -123,7 +123,7 @@
    "discount": 33,
    "validFrom": "2026-12-07",
    "validTo": "2026-12-12",
-   "image": "https://www.volg.ch/fileadmin/_processed_/f/2/csm_promo_78157_de_c2e8b9f0e0.jpg",
+   "image": "https://www.volg.ch/fileadmin/_processed_/f/2/csm_promo_78157_de_0572bc2a88.jpg",
    "url": "https://www.volg.ch/sortiment/wochenaktionen/",
    "cat": null
   },
@@ -136,7 +136,7 @@
    "discount": 21,
    "validFrom": "2026-12-07",
    "validTo": "2026-12-12",
-   "image": "https://www.volg.ch/fileadmin/_processed_/f/3/csm_promo_78168_de_f2833ae58c.jpg",
+   "image": "https://www.volg.ch/fileadmin/_processed_/f/3/csm_promo_78168_de_2bea64d970.jpg",
    "url": "https://www.volg.ch/sortiment/wochenaktionen/",
    "cat": null
   },
@@ -149,7 +149,7 @@
    "discount": 20,
    "validFrom": "2026-12-07",
    "validTo": "2026-12-12",
-   "image": "https://www.volg.ch/fileadmin/_processed_/e/0/csm_promo_78174_de_e491ed310b.jpg",
+   "image": "https://www.volg.ch/fileadmin/_processed_/e/0/csm_promo_78174_de_0bc634747f.jpg",
    "url": "https://www.volg.ch/sortiment/wochenaktionen/",
    "cat": null
   },
@@ -162,7 +162,7 @@
    "discount": 20,
    "validFrom": "2026-12-07",
    "validTo": "2026-12-12",
-   "image": "https://www.volg.ch/fileadmin/_processed_/b/7/csm_promo_78164_de_0235525a47.jpg",
+   "image": "https://www.volg.ch/fileadmin/_processed_/b/7/csm_promo_78164_de_a87ffb549c.jpg",
    "url": "https://www.volg.ch/sortiment/wochenaktionen/",
    "cat": null
   },
@@ -175,7 +175,7 @@
    "discount": 23,
    "validFrom": "2026-12-07",
    "validTo": "2026-12-12",
-   "image": "https://www.volg.ch/fileadmin/_processed_/1/d/csm_promo_78266_de_f4a76e0f8b.jpg",
+   "image": "https://www.volg.ch/fileadmin/_processed_/1/d/csm_promo_78266_de_fc57b96106.jpg",
    "url": "https://www.volg.ch/sortiment/wochenaktionen/",
    "cat": null
   },
@@ -188,7 +188,7 @@
    "discount": 35,
    "validFrom": "2026-12-07",
    "validTo": "2026-12-12",
-   "image": "https://www.volg.ch/fileadmin/_processed_/9/b/csm_promo_78182_de_d132c630cc.jpg",
+   "image": "https://www.volg.ch/fileadmin/_processed_/9/b/csm_promo_78182_de_02e62cd7d8.jpg",
    "url": "https://www.volg.ch/sortiment/wochenaktionen/",
    "cat": null
   },
@@ -201,7 +201,7 @@
    "discount": 21,
    "validFrom": "2026-12-07",
    "validTo": "2026-12-12",
-   "image": "https://www.volg.ch/fileadmin/_processed_/e/2/csm_promo_78106_de_54be38af7d.jpg",
+   "image": "https://www.volg.ch/fileadmin/_processed_/e/2/csm_promo_78106_de_aeb2bda97f.jpg",
    "url": "https://www.volg.ch/sortiment/wochenaktionen/",
    "cat": null
   },
@@ -214,7 +214,7 @@
    "discount": 20,
    "validFrom": "2026-12-07",
    "validTo": "2026-12-12",
-   "image": "https://www.volg.ch/fileadmin/_processed_/e/2/csm_promo_78130_de_b7424b0842.jpg",
+   "image": "https://www.volg.ch/fileadmin/_processed_/e/2/csm_promo_78130_de_76ce6be32b.jpg",
    "url": "https://www.volg.ch/sortiment/wochenaktionen/",
    "cat": null
   },
@@ -227,7 +227,7 @@
    "discount": 20,
    "validFrom": "2026-12-07",
    "validTo": "2026-12-12",
-   "image": "https://www.volg.ch/fileadmin/_processed_/3/1/csm_promo_78113_de_6982c372c8.jpg",
+   "image": "https://www.volg.ch/fileadmin/_processed_/3/1/csm_promo_78113_de_d77db876b2.jpg",
    "url": "https://www.volg.ch/sortiment/wochenaktionen/",
    "cat": null
   },
@@ -240,7 +240,7 @@
    "discount": 20,
    "validFrom": "2026-12-07",
    "validTo": "2026-12-12",
-   "image": "https://www.volg.ch/fileadmin/_processed_/3/9/csm_promo_78138_de_45c6589737.jpg",
+   "image": "https://www.volg.ch/fileadmin/_processed_/3/9/csm_promo_78138_de_b052930a35.jpg",
    "url": "https://www.volg.ch/sortiment/wochenaktionen/",
    "cat": null
   },
@@ -645,7 +645,7 @@
   {
    "store": "denner",
    "title": "Denner Schweinsnierstück",
-   "size": "geräuchert, 100 g",
+   "size": "geschnitten, geräuchert, 100 g",
    "price": 3.9,
    "regular": null,
    "discount": null,
@@ -849,12 +849,12 @@
   {
    "store": "lidl",
    "title": "Orangen",
-   "size": "Pro kg",
+   "size": "Herkunft: Spanien Pro kg",
    "price": 1.09,
    "regular": 1.95,
    "discount": 44,
    "validFrom": "2026-12-11",
-   "validTo": "2026-12-11",
+   "validTo": "2026-12-13",
    "image": "https://imgproxy-retcat.assets.schwarz/3zwPuShs10OOehuc6MSd8snSlsRLS8s4CrjeIJtXBik/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS80OTdERTQ1N0MyMDkyNEQ1REJCRDBDM0Q/5QkIzODcxRDc3RTQ0RDYwQTJENjZBQUEyMjg1OUNBMERENDQzQkU2LnBuZw.png",
    "url": "https://www.lidl.ch/p/de-CH/orangen/p10062212",
    "cat": "Food"
@@ -862,46 +862,20 @@
   {
    "store": "lidl",
    "title": "Pflaumen dunkel",
-   "size": "Pro kg",
+   "size": "Herkunft: Italien Pro kg",
    "price": 1.99,
    "regular": 2.99,
    "discount": 33,
    "validFrom": "2026-12-11",
-   "validTo": "2026-12-11",
+   "validTo": "2026-12-13",
    "image": "https://imgproxy-retcat.assets.schwarz/oeYIVm9cCHVzNtlqBNokktMzi7bSfnytbJJcaFvsrMc/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS9CMEE3RDNFQTIzN0ZDQkJBQjgyNzMyRjl/BMzI1MTQwNDA5OEVERjY1MUJDQ0FGOEUyRkE4NkZCODA0MThDMUYxLnBuZw.png",
    "url": "https://www.lidl.ch/p/de-CH/pflaumen-dunkel/p10061257",
    "cat": "Food"
   },
   {
    "store": "lidl",
-   "title": "Kaki",
-   "size": "Pro Stück",
-   "price": 0.49,
-   "regular": 0.89,
-   "discount": 45,
-   "validFrom": "2026-12-11",
-   "validTo": "2026-12-11",
-   "image": "https://imgproxy-retcat.assets.schwarz/nIBczwkywafOKxdbjLTt1rsnqyyzf4tAmiOcQMLTBQo/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS84OTJBNEQ5MjFDOEVENzMwOTAzOTk4QzV/FMjIwODAwNjUyQzM1RjE5N0ZCNUYxOEFGREUzQkRDQjg3MUU3OTFGLnBuZw.png",
-   "url": "https://www.lidl.ch/p/de-CH/kaki/p10061675",
-   "cat": "Food"
-  },
-  {
-   "store": "lidl",
-   "title": "Kiwi",
-   "size": "Pro 3 Stück 1 Stück = 0.43",
-   "price": 1.29,
-   "regular": 1.79,
-   "discount": 28,
-   "validFrom": "2026-12-11",
-   "validTo": "2026-12-11",
-   "image": "https://imgproxy-retcat.assets.schwarz/wSn0HOT5DREjRaaFJ_89vxizXDg0w8CYizzkxDrcsVA/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS9FOTg3RDA4Q0QyQUI1QzRGMzM2OEFGQ0M/2MjRBRTQzODE4RDNEM0NFMjZDRjBBNDBFQ0REODVDNTI1NTIwOTdFLnBuZw.png",
-   "url": "https://www.lidl.ch/p/de-CH/kiwi/p10063749",
-   "cat": "Food"
-  },
-  {
-   "store": "lidl",
    "title": "Heidelbeeren",
-   "size": "Pro 400 g 100 g = 1.00",
+   "size": "Herkunft: Peru, Chile Pro 400 g 100 g = 1.00",
    "price": 3.99,
    "regular": 4.95,
    "discount": 19,
@@ -913,26 +887,13 @@
   },
   {
    "store": "lidl",
-   "title": "Kopfsalatherzen",
-   "size": "Pro 2 Stück 1 Stk. = 1.00",
-   "price": 1.99,
-   "regular": 2.95,
-   "discount": 33,
-   "validFrom": "2026-12-11",
-   "validTo": "2026-12-11",
-   "image": "https://imgproxy-retcat.assets.schwarz/fW8nA_JIl_hNJxmsY7G6rua6zZCI8SSj3gI38BpZUH4/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS85N0M1RERDMTQ2Mzc2M0MwQjE2OERDQ0J/FOEYxRDQ1ODJBRDlGNUZGM0VEMTYyNUNEMkQ0QkRENjA5OEJDNjlFLnBuZw.png",
-   "url": "https://www.lidl.ch/p/de-CH/kopfsalatherzen/p10063751",
-   "cat": "Food"
-  },
-  {
-   "store": "lidl",
    "title": "Bio Baby Spinat",
-   "size": "Pro 100 g",
+   "size": "Herkunft: Italien Pro 100 g",
    "price": 0.89,
    "regular": 1.29,
    "discount": 31,
    "validFrom": "2026-12-11",
-   "validTo": "2026-12-11",
+   "validTo": "2026-12-13",
    "image": "https://imgproxy-retcat.assets.schwarz/EE61Go8IU8x7NcD163_7aDb1J2leD49yV8xx2yWoOHc/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS9DNTc2MkFBNTk1OERGRjY0OURCOTk3QkN/GRjY2MDI2MzVBMTcxOEYxOEFCNUU5MTRDOUY4OTRCQTc1NDA4MjEzLnBuZw.png",
    "url": "https://www.lidl.ch/p/de-CH/bio-baby-spinat/p10063752",
    "cat": "Food"
@@ -940,38 +901,25 @@
   {
    "store": "lidl",
    "title": "Stangenbohnen",
-   "size": "Pro 500 g 100 g = 0.36",
+   "size": "Herkunft: Marokko Pro 500 g 100 g = 0.36",
    "price": 1.79,
    "regular": 2.29,
    "discount": 22,
    "validFrom": "2026-12-11",
-   "validTo": "2026-12-11",
+   "validTo": "2026-12-13",
    "image": "https://imgproxy-retcat.assets.schwarz/r4IkRlcqbVJ1wGpkLbzSsvEa-oL7WdqC35_X5fEXi5A/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS85OEFGMjUxRTA3Mjc3NjZBQjYxODkyRkN/CQkJFNEQ2NThGQkFBRkUxNTc1MEMzQjIwOTFGMUU5QjZFN0YxNDcxLnBuZw.png",
    "url": "https://www.lidl.ch/p/de-CH/stangenbohnen/p10063753",
    "cat": "Food"
   },
   {
    "store": "lidl",
-   "title": "Dattelcherrytomaten",
-   "size": "Pro 250 g 100 g = 0.48",
-   "price": 1.19,
-   "regular": 1.79,
-   "discount": 34,
-   "validFrom": "2026-12-11",
-   "validTo": "2026-12-11",
-   "image": "https://imgproxy-retcat.assets.schwarz/XznqhuJEWU-A7aS1gy22c03a4epSemR6D4j4BrO_3EY/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS8yREVCNjM4QzIxNUNERTBFQjFBRTI5RTE/1RjFCQ0E3OEQyNTBBQTQ4NDlFRUQ4RjEzQjVGRDQxNzE1QUNBREFFLnBuZw.png",
-   "url": "https://www.lidl.ch/p/de-CH/dattelcherrytomaten/p10063754",
-   "cat": "Food"
-  },
-  {
-   "store": "lidl",
    "title": "Bio Dattelcherrytomaten",
-   "size": "Pro 250 g 100 g = 0.40",
+   "size": "Herkunft: Spanien Pro 250 g 100 g = 0.40",
    "price": 0.99,
    "regular": 1.29,
    "discount": 23,
    "validFrom": "2026-12-11",
-   "validTo": "2026-12-11",
+   "validTo": "2026-12-13",
    "image": "https://imgproxy-retcat.assets.schwarz/D5BX2vFdlVNjaDdfcCX6ENxXHnb35p5CITvvWEmFM0k/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS8yQ0Q2NkJCMUM2NTY0M0Q2NTZCMTY2OTk/2MkFERkVGNTYwMjc0OERBQjU4NDkwMzhBRUE2OThCODMwNTdBQzcyLnBuZw.png",
    "url": "https://www.lidl.ch/p/de-CH/bio-dattelcherrytomaten/p10063755",
    "cat": "Food"
@@ -979,27 +927,79 @@
   {
    "store": "lidl",
    "title": "Romatomaten",
-   "size": "Pro 500 g 100 g = 0.30",
+   "size": "Herkunft: Spanien, Niederlande Pro 500 g 100 g = 0.30",
    "price": 1.49,
    "regular": 2.45,
    "discount": 39,
    "validFrom": "2026-12-11",
-   "validTo": "2026-12-11",
+   "validTo": "2026-12-13",
    "image": "https://imgproxy-retcat.assets.schwarz/_ddvL1_gl9WsHg9qiYyks5appsYvcaySMm_Y9Lyamto/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS9ENEE5REQwOTEzMTVGMTZEMEY5M0U1MEJ/GMkJEOEQzRTkyNjRBODJDQTJERUI2QzQxOTAzN0IxQUI4NUE2OTA5LnBuZw.png",
    "url": "https://www.lidl.ch/p/de-CH/romatomaten/p10062852",
    "cat": "Food"
   },
   {
    "store": "lidl",
-   "title": "Bio Fenchel",
-   "size": "Pro 500 g 100 g = 0.28",
+   "title": "Clementinen",
+   "size": "Herkunft: Spanien Pro kg",
    "price": 1.39,
-   "regular": 1.95,
-   "discount": 29,
+   "regular": 2.09,
+   "discount": 33,
    "validFrom": "2026-12-11",
-   "validTo": "2026-12-11",
-   "image": "https://imgproxy-retcat.assets.schwarz/SSWKFExMNzXXfa31PSYakgby4PXVbtg8g-jdJf1aKeU/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS8xQ0IzODhCM0M2MUQ4MjNDNTlDMzk3Q0Y/zMUEzNzMwNkYzQzc3QTY4OEIyMTg4NDJBMjIxQjEwM0ZGRDgxQUVGLnBuZw.png",
-   "url": "https://www.lidl.ch/p/de-CH/bio-fenchel/p10060732",
+   "validTo": "2026-12-12",
+   "image": "https://imgproxy-retcat.assets.schwarz/JaJynMogBFDunM0EPeq1GgO6c19hWW7beP4R8DiG13U/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS84MjQ0NDRDRDVGOTcwMUU1NjRCQzY0NTk/xN0E0MDBBQkEyOUU2MzU2MDlGMzRGRjQ1RjZEODBBOTA5MkRERDNCLnBuZw.png",
+   "url": "https://www.lidl.ch/p/de-CH/clementinen/p10063756",
+   "cat": "Food"
+  },
+  {
+   "store": "lidl",
+   "title": "Honigpomelo",
+   "size": "Herkunft: China Pro Stück",
+   "price": 1.29,
+   "regular": 1.79,
+   "discount": 28,
+   "validFrom": "2026-12-11",
+   "validTo": "2026-12-12",
+   "image": "https://imgproxy-retcat.assets.schwarz/1qkMeKic8Z2xSBggSwZHjD2ahPBVujdY8D9-NuO49YM/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS81MDBEQjU5OEQ0NzEzODAxMzQ0RjJEQjZ/GNTczODFEMTBGRDg0RjQ3QTMzRDEwMjFGRkE3MzU4NTg1QUU0NTAwLnBuZw.png",
+   "url": "https://www.lidl.ch/p/de-CH/honigpomelo/p10063757",
+   "cat": "Food"
+  },
+  {
+   "store": "lidl",
+   "title": "Trauben rot",
+   "size": "Herkunft: Brasilien, Peru Pro kg",
+   "price": 2.99,
+   "regular": 3.79,
+   "discount": 21,
+   "validFrom": "2026-12-11",
+   "validTo": "2026-12-12",
+   "image": "https://imgproxy-retcat.assets.schwarz/x8JIKiDnRsgnkIN_7OwcMCKS6tQJCcNGLB_TCM7Ngjk/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS8wRDE5NUFERTA1MEFEQjZCOEFGNDcwMkJ/BQTlFRDNDNjEyRkU5NDIwOUI5MjU3MUJDODA2RjdENDFGQUNFQTIzLnBuZw.png",
+   "url": "https://www.lidl.ch/p/de-CH/trauben-rot/p10063758",
+   "cat": "Food"
+  },
+  {
+   "store": "lidl",
+   "title": "Maroni",
+   "size": "Herkunft: Italien Pro kg",
+   "price": 4.99,
+   "regular": 6.99,
+   "discount": 29,
+   "validFrom": "2026-12-12",
+   "validTo": "2026-12-13",
+   "image": "https://imgproxy-retcat.assets.schwarz/IMqA4kdIfZbKHuHure8qACrgcuUCh6CwLdV-cNGV9PU/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS9DRTMwMUY4QzNDNkQ4MUFDQ0IwQTNBRDN/DRDMxQkVDRkIwQjQ2Mjc0NEU1NURENjlBNzIwNzZBNUI4NDMzNUQ1LnBuZw.png",
+   "url": "https://www.lidl.ch/p/de-CH/maroni/p10063761",
+   "cat": "Food"
+  },
+  {
+   "store": "lidl",
+   "title": "Peperoni Mix",
+   "size": "Herkunft: Spanien Pro 100 g",
+   "price": 0.69,
+   "regular": 0.95,
+   "discount": 27,
+   "validFrom": "2026-12-12",
+   "validTo": "2026-12-13",
+   "image": "https://imgproxy-retcat.assets.schwarz/C4CZ9CxdBZ2qrKPMWG7sCR4wipwZMTPoeQid45yfZ7U/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS9FRjdFMjgxMDIxMzc0QkMxNUIyQTJCQUZ/BQjVFNDA4MTY4NjVGMThGNEM5RkQyN0IwQjVDNjg4NkNDODhFMzc3LnBuZw.png",
+   "url": "https://www.lidl.ch/p/de-CH/peperoni-mix/p10063762",
    "cat": "Food"
   },
   {
@@ -4170,7 +4170,7 @@
    "discount": null,
    "validFrom": "2026-12-10",
    "validTo": "2026-12-16",
-   "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/2c2063ef-7fb5-4489-aa94-6a3f681f30e9/TitanPfanne",
+   "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/323043ce-63c4-4b26-92b7-ea952aac1ffe/TitanPfanne",
    "url": "https://www.aldi-suisse.ch/de/produkt/crofton-titan-pfanne-000000000000752993",
    "cat": null
   },
@@ -4560,7 +4560,7 @@
    "discount": null,
    "validFrom": "2026-12-10",
    "validTo": "2026-12-16",
-   "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/6f18b847-aac7-4ddd-a8e6-014be350fb6c/Duftkerze%20mit%20Holzdeckel",
+   "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/e97ed39f-de12-47e8-af83-736203b43548/Duftkerze%20mit%20Holzdeckel",
    "url": "https://www.aldi-suisse.ch/de/produkt/home-creation-duftkerze-mit-holzdeckel-000000000000755036",
    "cat": null
   },
@@ -5990,7 +5990,7 @@
    "discount": null,
    "validFrom": "2026-12-14",
    "validTo": "2026-12-20",
-   "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/dc8a871f-55f8-4314-a65d-07eccdd61762/DamenSoftshellmantel",
+   "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/372bae6c-57e8-42db-943d-450d347b339f/DamenSoftshellmantel",
    "url": "https://www.aldi-suisse.ch/de/produkt/crane-damen-softshellmantel-7495381588161432732128",
    "cat": null
   },
@@ -6003,7 +6003,7 @@
    "discount": null,
    "validFrom": "2026-12-14",
    "validTo": "2026-12-20",
-   "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/21c55f5d-de4d-463c-9555-096f366fc77a/HerrenSoftshellmantel",
+   "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/de5a99c1-118d-49ad-aa5c-d151ed14bd3e/HerrenSoftshellmantel",
    "url": "https://www.aldi-suisse.ch/de/produkt/crane-herren-softshellmantel-7495381588161432732123",
    "cat": null
   },
@@ -6191,28 +6191,28 @@
   },
   {
    "store": "aldi",
-   "title": "CRANE Damen-Fleeceshirt",
+   "title": "CRANE Damen-/Herren-Fleeceshirt",
    "size": "",
    "price": 8.99,
    "regular": null,
    "discount": null,
    "validFrom": "2026-12-14",
    "validTo": "2026-12-20",
-   "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/877c184e-0c78-4cb2-aece-aee2bf8c648f/DamenFleeceshirt",
-   "url": "https://www.aldi-suisse.ch/de/produkt/crane-damen-fleeceshirt-7541111588161433373073",
+   "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/877c184e-0c78-4cb2-aece-aee2bf8c648f/DamenHerrenFleeceshirt",
+   "url": "https://www.aldi-suisse.ch/de/produkt/crane-damen-herren-fleeceshirt-7541111588161440498185",
    "cat": null
   },
   {
    "store": "aldi",
-   "title": "CRANE Herren-Fleeceshirt",
+   "title": "CRANE Damen-/Herren-Fleeceshirt",
    "size": "",
    "price": 8.99,
    "regular": null,
    "discount": null,
    "validFrom": "2026-12-14",
    "validTo": "2026-12-20",
-   "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/f43ea77d-9629-4d0a-b1f7-87099bfb23c3/HerrenFleeceshirt",
-   "url": "https://www.aldi-suisse.ch/de/produkt/crane-herren-fleeceshirt-7541111588161433373078",
+   "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/f43ea77d-9629-4d0a-b1f7-87099bfb23c3/DamenHerrenFleeceshirt",
+   "url": "https://www.aldi-suisse.ch/de/produkt/crane-damen-herren-fleeceshirt-7541111588161440498190",
    "cat": null
   },
   {
@@ -6224,7 +6224,7 @@
    "discount": null,
    "validFrom": "2026-12-14",
    "validTo": "2026-12-20",
-   "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/f758eba9-750f-460e-bef8-9bdfa56f0047/KinderWinterLeggings",
+   "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/67a3f056-5254-4b22-9897-cd509aada5d3/KinderWinterLeggings",
    "url": "https://www.aldi-suisse.ch/de/produkt/lily-dan-kinder-winter-leggings-000000000000754240",
    "cat": null
   },
@@ -6302,7 +6302,7 @@
    "discount": null,
    "validFrom": "2026-12-14",
    "validTo": "2026-12-20",
-   "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/1e976e61-4cc3-4d71-a0ab-e54e42915d4c/HerrenSherpaJacke",
+   "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/7199408a-ea0f-4850-9989-f943c0d70c3d/HerrenSherpaJacke",
    "url": "https://www.aldi-suisse.ch/de/produkt/crane-herren-sherpa-jacke-000000000000756356",
    "cat": null
   },
@@ -6367,7 +6367,7 @@
    "discount": null,
    "validFrom": "2026-12-14",
    "validTo": "2026-12-20",
-   "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/fd64e96c-5b91-4d31-af39-3731f240b566/DamenTeddyJacke",
+   "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/195b5f43-f575-481b-9de0-e80c61c4f923/DamenTeddyJacke",
    "url": "https://www.aldi-suisse.ch/de/produkt/up2fashion-women-damen-teddy-jacke-000000000000761732",
    "cat": null
   },
