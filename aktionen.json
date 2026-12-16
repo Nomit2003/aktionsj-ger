@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-15T06:55+01:00",
+ "updated": "2026-12-16T05:54+01:00",
  "stores": {
   "volg": {
    "ok": true,
    "count": 25,
-   "updated": "2026-12-15"
+   "updated": "2026-12-16"
   },
   "denner": {
    "ok": true,
    "count": 29,
-   "updated": "2026-12-15"
+   "updated": "2026-12-16"
   },
   "lidl": {
    "ok": true,
    "count": 226,
-   "updated": "2026-12-15"
+   "updated": "2026-12-16"
   },
   "aldi": {
    "ok": true,
    "count": 246,
-   "updated": "2026-12-15"
+   "updated": "2026-12-16"
   }
  },
  "offers": [
@@ -32,7 +32,7 @@
    "discount": 30,
    "validFrom": "2026-12-16",
    "validTo": "2026-12-19",
-   "image": "https://www.volg.ch/fileadmin/_processed_/2/6/csm_promo_78439_de_18c31b07ab.jpg",
+   "image": "https://www.volg.ch/fileadmin/_processed_/2/6/csm_promo_78439_de_23fc6a57af.jpg",
    "url": "https://www.volg.ch/sortiment/wochenaktionen/",
    "cat": null
   },
@@ -45,7 +45,7 @@
    "discount": 20,
    "validFrom": "2026-12-16",
    "validTo": "2026-12-19",
-   "image": "https://www.volg.ch/fileadmin/_processed_/b/a/csm_promo_78427_de_9d096fe527.jpg",
+   "image": "https://www.volg.ch/fileadmin/_processed_/b/a/csm_promo_78427_de_66d3e9d264.jpg",
    "url": "https://www.volg.ch/sortiment/wochenaktionen/",
    "cat": null
   },
@@ -58,7 +58,7 @@
    "discount": 22,
    "validFrom": "2026-12-16",
    "validTo": "2026-12-19",
-   "image": "https://www.volg.ch/fileadmin/_processed_/1/4/csm_promo_78492_de_a063ce87c9.jpg",
+   "image": "https://www.volg.ch/fileadmin/_processed_/1/4/csm_promo_78492_de_12c849374c.jpg",
    "url": "https://www.volg.ch/sortiment/wochenaktionen/",
    "cat": null
   },
@@ -71,7 +71,7 @@
    "discount": 22,
    "validFrom": "2026-12-16",
    "validTo": "2026-12-19",
-   "image": "https://www.volg.ch/fileadmin/_processed_/8/5/csm_promo_78452_de_4d986a4496.jpg",
+   "image": "https://www.volg.ch/fileadmin/_processed_/8/5/csm_promo_78452_de_0707a5d821.jpg",
    "url": "https://www.volg.ch/sortiment/wochenaktionen/",
    "cat": null
   },
@@ -84,7 +84,7 @@
    "discount": 21,
    "validFrom": "2026-12-16",
    "validTo": "2026-12-19",
-   "image": "https://www.volg.ch/fileadmin/_processed_/d/5/csm_promo_78478_de_68e4fea98b.jpg",
+   "image": "https://www.volg.ch/fileadmin/_processed_/d/5/csm_promo_78478_de_c12ab586ec.jpg",
    "url": "https://www.volg.ch/sortiment/wochenaktionen/",
    "cat": null
   },
@@ -97,7 +97,7 @@
    "discount": 26,
    "validFrom": "2026-12-16",
    "validTo": "2026-12-19",
-   "image": "https://www.volg.ch/fileadmin/_processed_/a/c/csm_promo_78411_de_49ee3f6db0.jpg",
+   "image": "https://www.volg.ch/fileadmin/_processed_/a/c/csm_promo_78411_de_2908fefdd6.jpg",
    "url": "https://www.volg.ch/sortiment/wochenaktionen/",
    "cat": null
   },
@@ -110,7 +110,7 @@
    "discount": 25,
    "validFrom": "2026-12-16",
    "validTo": "2026-12-19",
-   "image": "https://www.volg.ch/fileadmin/_processed_/2/d/csm_promo_78408_de_1b568b029e.jpg",
+   "image": "https://www.volg.ch/fileadmin/_processed_/2/d/csm_promo_78408_de_bcfec00780.jpg",
    "url": "https://www.volg.ch/sortiment/wochenaktionen/",
    "cat": null
   },
@@ -123,7 +123,7 @@
    "discount": 42,
    "validFrom": "2026-12-14",
    "validTo": "2026-12-19",
-   "image": "https://www.volg.ch/fileadmin/_processed_/a/2/csm_promo_78393_de_3d4172e841.jpg",
+   "image": "https://www.volg.ch/fileadmin/_processed_/a/2/csm_promo_78393_de_1addbc630d.jpg",
    "url": "https://www.volg.ch/sortiment/wochenaktionen/",
    "cat": null
   },
@@ -136,7 +136,7 @@
    "discount": 20,
    "validFrom": "2026-12-14",
    "validTo": "2026-12-19",
-   "image": "https://www.volg.ch/fileadmin/_processed_/9/9/csm_promo_78381_de_501cf108bb.jpg",
+   "image": "https://www.volg.ch/fileadmin/_processed_/9/9/csm_promo_78381_de_6efd5b2a66.jpg",
    "url": "https://www.volg.ch/sortiment/wochenaktionen/",
    "cat": null
   },
@@ -149,7 +149,7 @@
    "discount": 21,
    "validFrom": "2026-12-14",
    "validTo": "2026-12-19",
-   "image": "https://www.volg.ch/fileadmin/_processed_/e/1/csm_promo_78351_de_4d302b2be1.jpg",
+   "image": "https://www.volg.ch/fileadmin/_processed_/e/1/csm_promo_78351_de_fb9a252150.jpg",
    "url": "https://www.volg.ch/sortiment/wochenaktionen/",
    "cat": null
   },
@@ -162,7 +162,7 @@
    "discount": 21,
    "validFrom": "2026-12-14",
    "validTo": "2026-12-19",
-   "image": "https://www.volg.ch/fileadmin/_processed_/a/8/csm_promo_78348_de_688477766f.jpg",
+   "image": "https://www.volg.ch/fileadmin/_processed_/a/8/csm_promo_78348_de_c837218cc6.jpg",
    "url": "https://www.volg.ch/sortiment/wochenaktionen/",
    "cat": null
   },
@@ -175,7 +175,7 @@
    "discount": 27,
    "validFrom": "2026-12-14",
    "validTo": "2026-12-19",
-   "image": "https://www.volg.ch/fileadmin/_processed_/f/7/csm_promo_78468_de_418ea58e9d.jpg",
+   "image": "https://www.volg.ch/fileadmin/_processed_/f/7/csm_promo_78468_de_ea927d19c6.jpg",
    "url": "https://www.volg.ch/sortiment/wochenaktionen/",
    "cat": null
   },
@@ -188,7 +188,7 @@
    "discount": 22,
    "validFrom": "2026-12-14",
    "validTo": "2026-12-19",
-   "image": "https://www.volg.ch/fileadmin/_processed_/4/4/csm_promo_78407_de_ad0f8319b4.jpg",
+   "image": "https://www.volg.ch/fileadmin/_processed_/4/4/csm_promo_78407_de_02ba3498ef.jpg",
    "url": "https://www.volg.ch/sortiment/wochenaktionen/",
    "cat": null
   },
@@ -201,7 +201,7 @@
    "discount": 20,
    "validFrom": "2026-12-14",
    "validTo": "2026-12-19",
-   "image": "https://www.volg.ch/fileadmin/_processed_/1/b/csm_promo_78300_de_eab78fa801.jpg",
+   "image": "https://www.volg.ch/fileadmin/_processed_/1/b/csm_promo_78300_de_a4742fd45d.jpg",
    "url": "https://www.volg.ch/sortiment/wochenaktionen/",
    "cat": null
   },
@@ -214,7 +214,7 @@
    "discount": 21,
    "validFrom": "2026-12-14",
    "validTo": "2026-12-19",
-   "image": "https://www.volg.ch/fileadmin/_processed_/8/1/csm_promo_78336_de_564e5b596d.jpg",
+   "image": "https://www.volg.ch/fileadmin/_processed_/8/1/csm_promo_78336_de_ee3f79dac9.jpg",
    "url": "https://www.volg.ch/sortiment/wochenaktionen/",
    "cat": null
   },
@@ -227,7 +227,7 @@
    "discount": 21,
    "validFrom": "2026-12-14",
    "validTo": "2026-12-19",
-   "image": "https://www.volg.ch/fileadmin/_processed_/d/9/csm_promo_78316_de_2ebd8b0245.jpg",
+   "image": "https://www.volg.ch/fileadmin/_processed_/d/9/csm_promo_78316_de_97ed2b2729.jpg",
    "url": "https://www.volg.ch/sortiment/wochenaktionen/",
    "cat": null
   },
@@ -240,7 +240,7 @@
    "discount": 21,
    "validFrom": "2026-12-14",
    "validTo": "2026-12-19",
-   "image": "https://www.volg.ch/fileadmin/_processed_/8/2/csm_promo_78327_de_01_558b614296.jpg",
+   "image": "https://www.volg.ch/fileadmin/_processed_/8/2/csm_promo_78327_de_01_f0668ed2e6.jpg",
    "url": "https://www.volg.ch/sortiment/wochenaktionen/",
    "cat": null
   },
@@ -5651,7 +5651,7 @@
    "discount": null,
    "validFrom": "2026-12-14",
    "validTo": "2026-12-20",
-   "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/0e0f4610-890b-45fa-8b68-4f58c6f45e6d/DamenHerrenFilzfinken",
+   "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/7a21c597-8aef-4e79-aec3-12d59fc5acb3/DamenHerrenFilzfinken",
    "url": "https://www.aldi-suisse.ch/de/produkt/up2fashion-basics-damen-herren-filzfinken-000000000000747640",
    "cat": null
   },
@@ -6028,7 +6028,7 @@
    "discount": null,
    "validFrom": "2026-12-14",
    "validTo": "2026-12-20",
-   "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/7199408a-ea0f-4850-9989-f943c0d70c3d/HerrenSherpaJacke",
+   "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/ccc48805-7098-441f-9e53-16770c647f09/HerrenSherpaJacke",
    "url": "https://www.aldi-suisse.ch/de/produkt/crane-herren-sherpa-jacke-000000000000756356",
    "cat": null
   },
