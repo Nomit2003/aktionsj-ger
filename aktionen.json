@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T12:31+01:00",
+ "updated": "2026-12-26T11:59+01:00",
  "stores": {
   "volg": {
    "ok": false,
@@ -10,17 +10,17 @@
   "denner": {
    "ok": true,
    "count": 30,
-   "updated": "2026-12-25"
+   "updated": "2026-12-26"
   },
   "lidl": {
    "ok": true,
    "count": 81,
-   "updated": "2026-12-25"
+   "updated": "2026-12-26"
   },
   "aldi": {
    "ok": true,
    "count": 220,
-   "updated": "2026-12-25"
+   "updated": "2026-12-26"
   }
  },
  "offers": [
@@ -2411,7 +2411,7 @@
    "store": "aldi",
    "title": "RIVELLA Rivella, Rot",
    "size": "1.5 l (CHF 1.00/1 l)",
-   "price": 1.69,
+   "price": 1.5,
    "regular": null,
    "discount": null,
    "validFrom": "2026-12-21",
@@ -2424,7 +2424,7 @@
    "store": "aldi",
    "title": "RIVELLA Rivella, Blau",
    "size": "1.5 l (CHF 1.00/1 l)",
-   "price": 1.69,
+   "price": 1.5,
    "regular": null,
    "discount": null,
    "validFrom": "2026-12-21",
