@@ -1,19 +1,19 @@
 {
-"updated": "2026-12-26",
+"updated": "2026-12-27",
 "stores": {
 "volg": {
 "count": 123,
-"updated": "2026-12-26",
+"updated": "2026-12-27",
 "source": "Normalpreise aus den Wochenaktionen (statt-Preis)"
 },
 "lidl": {
-"count": 197,
-"updated": "2026-12-26",
+"count": 217,
+"updated": "2026-12-27",
 "source": "Normalpreise aus den Wochenaktionen (statt-Preis)"
 },
 "denner": {
 "count": 159,
-"updated": "2026-12-26",
+"updated": "2026-12-27",
 "source": "Normalpreise aus den Wochenaktionen (statt-Preis)"
 },
 "aldi": {
@@ -22195,7 +22195,7 @@
 "title": "Albert Spiess Bündner Rohschinken Surchoix",
 "size": "5 Monate gereift, geschnitten, Schweiz, 153 g",
 "price": 12.15,
-"date": "2026-12-26",
+"date": "2026-12-27",
 "src": "statt"
 },
 {
@@ -22235,7 +22235,7 @@
 "title": "Badoux Murailles Blanc AOC Chablais",
 "size": "2025",
 "price": 134.4,
-"date": "2026-12-26",
+"date": "2026-12-27",
 "src": "statt"
 },
 {
@@ -22251,7 +22251,7 @@
 "title": "Bertolli Olivenöl Extra Vergine Originale",
 "size": "2 Liter",
 "price": 34.0,
-"date": "2026-12-26",
+"date": "2026-12-27",
 "src": "statt"
 },
 {
@@ -22299,7 +22299,7 @@
 "title": "Black Angus Rindshuft",
 "size": "am Stück, Uruguay/Argentinien, ca. 800 g, per 100 g",
 "price": 5.9,
-"date": "2026-12-26",
+"date": "2026-12-27",
 "src": "statt"
 },
 {
@@ -22563,7 +22563,7 @@
 "title": "Denner Kalbscipollata",
 "size": "Kalb und Schwein, 2 x 200 g",
 "price": 7.0,
-"date": "2026-12-26",
+"date": "2026-12-27",
 "src": "statt"
 },
 {
@@ -22699,7 +22699,7 @@
 "title": "Denner Schweinshuft",
 "size": "am Stück, ca. 600 g, per 100 g",
 "price": 1.85,
-"date": "2026-12-26",
+"date": "2026-12-27",
 "src": "statt"
 },
 {
@@ -22715,7 +22715,7 @@
 "title": "Denner Schweinsnierstück",
 "size": "am Stück, ca. 900 g, per 100 g",
 "price": 2.25,
-"date": "2026-12-26",
+"date": "2026-12-27",
 "src": "statt"
 },
 {
@@ -22747,7 +22747,7 @@
 "title": "Eisbergsalat",
 "size": "Spanien, per Stück",
 "price": 1.5,
-"date": "2026-12-26",
+"date": "2026-12-27",
 "src": "statt"
 },
 {
@@ -22811,7 +22811,7 @@
 "title": "Epicuro Bianco Chardonnay/Fiano Puglia IGP",
 "size": "2025",
 "price": 59.7,
-"date": "2026-12-26",
+"date": "2026-12-27",
 "src": "statt"
 },
 {
@@ -22835,7 +22835,7 @@
 "title": "Epicuro Primitivo di Manduria DOP",
 "size": "2024",
 "price": 59.7,
-"date": "2026-12-26",
+"date": "2026-12-27",
 "src": "statt"
 },
 {
@@ -22859,7 +22859,7 @@
 "title": "Evian Mineralwasser",
 "size": "ohne Kohlensäure, 6 x 1,5 Liter",
 "price": 6.6,
-"date": "2026-12-26",
+"date": "2026-12-27",
 "src": "statt"
 },
 {
@@ -22891,7 +22891,7 @@
 "title": "Feldschlösschen Bier Original",
 "size": "24 x 50 cl",
 "price": 46.0,
-"date": "2026-12-26",
+"date": "2026-12-27",
 "src": "statt"
 },
 {
@@ -22899,7 +22899,7 @@
 "title": "Fürstenländer Nuss-Schinkli",
 "size": "Schwein, Schweiz, ca. 900 g, per 100 g",
 "price": 2.15,
-"date": "2026-12-26",
+"date": "2026-12-27",
 "src": "statt"
 },
 {
@@ -22915,7 +22915,7 @@
 "title": "Granatapfel",
 "size": "Spanien/Italien/Türkei, per Stück",
 "price": 1.5,
-"date": "2026-12-26",
+"date": "2026-12-27",
 "src": "statt"
 },
 {
@@ -22987,7 +22987,7 @@
 "title": "IP-SUISSE Edelschinken",
 "size": "geschnitten, 2 x 150 g",
 "price": 9.9,
-"date": "2026-12-26",
+"date": "2026-12-27",
 "src": "statt"
 },
 {
@@ -22995,7 +22995,7 @@
 "title": "IP-SUISSE Karotten",
 "size": "1 kg",
 "price": 2.2,
-"date": "2026-12-26",
+"date": "2026-12-27",
 "src": "statt"
 },
 {
@@ -23011,7 +23011,7 @@
 "title": "IP-SUISSE Kartoffeln",
 "size": "festkochend, 2,5 kg",
 "price": 4.0,
-"date": "2026-12-26",
+"date": "2026-12-27",
 "src": "statt"
 },
 {
@@ -23059,7 +23059,7 @@
 "title": "Kiwi",
 "size": "Italien/Griechenland, per Stück",
 "price": 0.7,
-"date": "2026-12-26",
+"date": "2026-12-27",
 "src": "statt"
 },
 {
@@ -23075,7 +23075,7 @@
 "title": "Mandarinen",
 "size": "Spanien, 1 kg",
 "price": 1.95,
-"date": "2026-12-26",
+"date": "2026-12-27",
 "src": "statt"
 },
 {
@@ -23171,7 +23171,7 @@
 "title": "Orangen blond",
 "size": "Spanien, 2 kg",
 "price": 2.8,
-"date": "2026-12-26",
+"date": "2026-12-27",
 "src": "statt"
 },
 {
@@ -23355,7 +23355,7 @@
 "title": "Schweppes Bitter Lemon",
 "size": "6 x 1 Liter",
 "price": 18.9,
-"date": "2026-12-26",
+"date": "2026-12-27",
 "src": "statt"
 },
 {
@@ -23363,7 +23363,7 @@
 "title": "Schweppes Indian Tonic",
 "size": "6 x 1 Liter",
 "price": 18.9,
-"date": "2026-12-26",
+"date": "2026-12-27",
 "src": "statt"
 },
 {
@@ -23371,7 +23371,7 @@
 "title": "Schweppes Wild Berry",
 "size": "6 x 1 Liter",
 "price": 18.9,
-"date": "2026-12-26",
+"date": "2026-12-27",
 "src": "statt"
 },
 {
@@ -23395,7 +23395,7 @@
 "title": "Super Bock Bier",
 "size": "24 x 33 cl",
 "price": 31.8,
-"date": "2026-12-26",
+"date": "2026-12-27",
 "src": "statt"
 },
 {
@@ -23483,7 +23483,7 @@
 "title": "ALESTO Cashewkerne",
 "size": "Paprika, BBQ, Salz & Pfeffer Pro 150 g 100 g = 1.79 Mit Lidl Plus noch mehr sparen",
 "price": 2.99,
-"date": "2026-12-26",
+"date": "2026-12-27",
 "src": "statt"
 },
 {
@@ -23499,7 +23499,7 @@
 "title": "ALESTO Mandeln naturbelassen",
 "size": "Pro 200 g 100 g = 1.25 Mit Lidl Plus noch mehr sparen",
 "price": 2.65,
-"date": "2026-12-26",
+"date": "2026-12-27",
 "src": "statt"
 },
 {
@@ -23507,7 +23507,7 @@
 "title": "ALESTO Mini Nussmischungen",
 "size": "Pro 60 g 100 g = 1.65",
 "price": 1.29,
-"date": "2026-12-16",
+"date": "2026-12-27",
 "src": "statt"
 },
 {
@@ -23675,7 +23675,7 @@
 "title": "Bio Orangen",
 "size": "Herkunft: Spanien Pro 1 kg Mit Lidl Plus noch mehr sparen",
 "price": 2.29,
-"date": "2026-12-16",
+"date": "2026-12-27",
 "src": "statt"
 },
 {
@@ -23744,6 +23744,14 @@
 },
 {
 "store": "lidl",
+"title": "CHIO Chips",
+"size": "Salz, Paprika Pro 280 g 100 g = 1.36",
+"price": 5.49,
+"date": "2026-12-27",
+"src": "statt"
+},
+{
+"store": "lidl",
 "title": "CHIRAT Cornichons",
 "size": "Pro 230 g (Abtropfgewicht) 100 g = 1.73",
 "price": 4.49,
@@ -23772,6 +23780,14 @@
 "size": "Pro 265 g (Abtropfgewicht) 100 g = 1.13",
 "price": 4.19,
 "date": "2026-12-22",
+"src": "statt"
+},
+{
+"store": "lidl",
+"title": "CIEN Korean Beauty Face Care",
+"size": "Diverse Sorten Pro 30-125 ml 1 l = 133.00-31.90",
+"price": 5.99,
+"date": "2026-12-27",
 "src": "statt"
 },
 {
@@ -23811,7 +23827,15 @@
 "title": "Caprice des Dieux",
 "size": "Französischer Rahm-Weichkäse Pro 300 g 100 g = 1.58",
 "price": 5.95,
-"date": "2026-12-26",
+"date": "2026-12-27",
+"src": "statt"
+},
+{
+"store": "lidl",
+"title": "Cheese Twist",
+"size": "Pro 95 g 100 g = 1.04",
+"price": 1.59,
+"date": "2026-12-27",
 "src": "statt"
 },
 {
@@ -23819,7 +23843,7 @@
 "title": "Cherrystrauchtomaten",
 "size": "Herkunft: Spanien, Italien, Marokko Pro 500 g 100 g = 0.34",
 "price": 2.49,
-"date": "2026-12-26",
+"date": "2026-12-27",
 "src": "statt"
 },
 {
@@ -23827,7 +23851,7 @@
 "title": "Clementinen",
 "size": "Herkunft: Spanien Pro kg Mit Lidl Plus noch mehr sparen",
 "price": 2.09,
-"date": "2026-12-26",
+"date": "2026-12-27",
 "src": "statt"
 },
 {
@@ -24011,7 +24035,7 @@
 "title": "FELIX Katzen-Trockenfutter",
 "size": "Rind, Huhn Pro 3 x 2 kg 1 kg = 4.23 Einzelpreis = 8.45",
 "price": 25.35,
-"date": "2026-12-26",
+"date": "2026-12-27",
 "src": "statt"
 },
 {
@@ -24027,7 +24051,7 @@
 "title": "FELIX Katzensnack Party Mix",
 "size": "Diverse Sorten Pro 3 x 200 g 100 g = 2.93 Einzelpreis = 5.85",
 "price": 17.55,
-"date": "2026-12-26",
+"date": "2026-12-27",
 "src": "statt"
 },
 {
@@ -24043,7 +24067,7 @@
 "title": "FISHER'S CHOICE ASC Dorade Royal",
 "size": "Herkunft: Griechenland, Kroatien, Türkei, Italien Pro 100 g Ca. 400-500 g",
 "price": 1.79,
-"date": "2026-12-16",
+"date": "2026-12-27",
 "src": "statt"
 },
 {
@@ -24131,7 +24155,7 @@
 "title": "Fendant du Valais AOC",
 "size": "Schweiz – Wallis Pro 0,75 l 1 l = 5.93",
 "price": 5.99,
-"date": "2026-12-26",
+"date": "2026-12-27",
 "src": "statt"
 },
 {
@@ -24139,7 +24163,7 @@
 "title": "Fertig-Fondue Trüffel",
 "size": "Pro 400 g 100 g = 1.00",
 "price": 4.99,
-"date": "2026-12-26",
+"date": "2026-12-27",
 "src": "statt"
 },
 {
@@ -24219,7 +24243,7 @@
 "title": "Heidelbeeren",
 "size": "Herkunft: Peru, Südafrika Pro 250 g 100 g = 1.20",
 "price": 3.95,
-"date": "2026-12-26",
+"date": "2026-12-27",
 "src": "statt"
 },
 {
@@ -24227,7 +24251,7 @@
 "title": "Honigpomelo",
 "size": "Herkunft: China Pro Stück Mit Lidl Plus noch mehr sparen",
 "price": 1.79,
-"date": "2026-12-22",
+"date": "2026-12-27",
 "src": "statt"
 },
 {
@@ -24323,7 +24347,7 @@
 "title": "Kiwi Gold",
 "size": "Herkunft: Italien Pro 500 g 100 g = 0.50",
 "price": 3.49,
-"date": "2026-12-26",
+"date": "2026-12-27",
 "src": "statt"
 },
 {
@@ -24387,7 +24411,23 @@
 "title": "MILBONA Edamer Scheiben",
 "size": "Pro 400 g 100 g = 0.61",
 "price": 2.95,
-"date": "2026-12-26",
+"date": "2026-12-27",
+"src": "statt"
+},
+{
+"store": "lidl",
+"title": "MILBONA Fruit King",
+"size": "Diverse Sorten Pro 12 x 60 g 100 g = 0.21",
+"price": 1.99,
+"date": "2026-12-27",
+"src": "statt"
+},
+{
+"store": "lidl",
+"title": "MILBONA High Protein Drink",
+"size": "Nougat, Cookies & Cream Pro 350 g 100 g = 0.28",
+"price": 1.35,
+"date": "2026-12-27",
 "src": "statt"
 },
 {
@@ -24395,7 +24435,23 @@
 "title": "MILBONA High Protein Pudding",
 "size": "Laktosefrei, Haselnuss, Karamell Pro 200 g 100 g = 0.75",
 "price": 1.89,
-"date": "2026-12-26",
+"date": "2026-12-27",
+"src": "statt"
+},
+{
+"store": "lidl",
+"title": "MILBONA Skyr Frucht",
+"size": "Diverse Sorten Pro 500 g 100 g = 0.33",
+"price": 2.35,
+"date": "2026-12-27",
+"src": "statt"
+},
+{
+"store": "lidl",
+"title": "MILBONA Weichkäse in Salzlake",
+"size": "Pro 1 kg Mit Lidl Plus noch mehr sparen",
+"price": 7.95,
+"date": "2026-12-27",
 "src": "statt"
 },
 {
@@ -24419,7 +24475,7 @@
 "title": "Mango",
 "size": "Herkunft: Peru, Brasilien Pro Stück Mit Lidl Plus noch mehr sparen",
 "price": 1.49,
-"date": "2026-12-26",
+"date": "2026-12-27",
 "src": "statt"
 },
 {
@@ -24464,6 +24520,14 @@
 },
 {
 "store": "lidl",
+"title": "NAUTICA Bio Räucherlachs",
+"size": "Pro 100 g",
+"price": 4.49,
+"date": "2026-12-27",
+"src": "statt"
+},
+{
+"store": "lidl",
 "title": "NAUTICA MSC Surimi Sticks",
 "size": "Pro 405 g 100 g = 0.57",
 "price": 2.79,
@@ -24492,6 +24556,22 @@
 "size": "Pro 200 g 100 g = 4.48",
 "price": 14.95,
 "date": "2026-11-25",
+"src": "statt"
+},
+{
+"store": "lidl",
+"title": "NIXE MSC Thunfisch Skipjack",
+"size": "In Sonnenblumenöl Pro 156 g (Abtropfgewicht) 100 g = 0.93",
+"price": 1.85,
+"date": "2026-12-27",
+"src": "statt"
+},
+{
+"store": "lidl",
+"title": "NIXE MSC Thunfisch im eigenen Saft",
+"size": "Pro 3 x 80 g 100 g = 0.66",
+"price": 1.99,
+"date": "2026-12-27",
 "src": "statt"
 },
 {
@@ -24539,7 +24619,7 @@
 "title": "Orangen",
 "size": "Herkunft: Spanien Pro kg Mit Lidl Plus noch mehr sparen",
 "price": 1.95,
-"date": "2026-12-26",
+"date": "2026-12-27",
 "src": "statt"
 },
 {
@@ -24563,7 +24643,7 @@
 "title": "PURINA ONE Katzentrockenfutter",
 "size": "Poulet, Lachs Pro 800 g 100 g = 0.81",
 "price": 7.89,
-"date": "2026-11-25",
+"date": "2026-12-27",
 "src": "statt"
 },
 {
@@ -24608,6 +24688,14 @@
 },
 {
 "store": "lidl",
+"title": "QUALITÉ SUISSE Bratspeck",
+"size": "Cura Porc Pro 140 g 100 g = 1.49",
+"price": 3.29,
+"date": "2026-12-27",
+"src": "statt"
+},
+{
+"store": "lidl",
 "title": "QUALITÉ SUISSE Bündnerfleisch (Aktion nur in der Westschweiz gültig)",
 "size": "Diese Aktion ist nur in der Westschweiz gültig. Classic, hauchdünn Pro 80 g/ 90 g 100 g = 6.56/ 5.83",
 "price": 6.75,
@@ -24640,6 +24728,14 @@
 },
 {
 "store": "lidl",
+"title": "QUALITÉ SUISSE Gruyère AOP surchoix",
+"size": "Pro 200 g 100 g = 1.75",
+"price": 4.39,
+"date": "2026-12-27",
+"src": "statt"
+},
+{
+"store": "lidl",
 "title": "QUALITÉ SUISSE Hackbraten zum Selberbacken",
 "size": "Herkunft: Schweiz Pro 600 g 100 g = 0.70",
 "price": 5.99,
@@ -24659,7 +24755,7 @@
 "title": "QUALITÉ SUISSE Hinterschinken",
 "size": "Herkunft: Schweiz Pro 200 g 100 g = 1.15",
 "price": 3.29,
-"date": "2026-12-26",
+"date": "2026-12-27",
 "src": "statt"
 },
 {
@@ -24668,6 +24764,14 @@
 "size": "Pro 500 g 100 g = 0.18",
 "price": 0.99,
 "date": "2026-12-22",
+"src": "statt"
+},
+{
+"store": "lidl",
+"title": "QUALITÉ SUISSE Naturjoghurt 3,5%",
+"size": "Pro 500 g 100 g = 0.17",
+"price": 1.15,
+"date": "2026-12-27",
 "src": "statt"
 },
 {
@@ -24683,7 +24787,7 @@
 "title": "QUALITÉ SUISSE Raclette 1/4 Laib",
 "size": "Pro 100 g Ca. 1,675 kg",
 "price": 1.09,
-"date": "2026-12-02",
+"date": "2026-12-27",
 "src": "statt"
 },
 {
@@ -24704,10 +24808,34 @@
 },
 {
 "store": "lidl",
+"title": "QUALITÉ SUISSE Raclette-Scheiben nature",
+"size": "Pro 400 g 100 g = 0.95",
+"price": 4.99,
+"date": "2026-12-27",
+"src": "statt"
+},
+{
+"store": "lidl",
 "title": "QUALITÉ SUISSE Rindshackfleisch light Family (Aktion nur im Tessin gültig)",
 "size": "Diese Aktion ist nur im Tessin gültig. Herkunft: Schweiz Pro 600 g 100 g = 1.83",
 "price": 12.49,
 "date": "2026-11-24",
+"src": "statt"
+},
+{
+"store": "lidl",
+"title": "QUALITÉ SUISSE Rösti Original",
+"size": "Pro 750 g 100 g = 0.26 Mit Lidl Plus noch mehr sparen",
+"price": 2.19,
+"date": "2026-12-27",
+"src": "statt"
+},
+{
+"store": "lidl",
+"title": "QUALITÉ SUISSE Schinken hauchdünn",
+"size": "Classic, geräuchert Pro 100 g",
+"price": 2.49,
+"date": "2026-12-27",
 "src": "statt"
 },
 {
@@ -24747,7 +24875,7 @@
 "title": "QUALITÉ SUISSE Schweizer Apfel rot",
 "size": "Herkunft: Schweiz Pro 1 kg",
 "price": 2.79,
-"date": "2026-12-26",
+"date": "2026-12-27",
 "src": "statt"
 },
 {
@@ -24792,6 +24920,14 @@
 },
 {
 "store": "lidl",
+"title": "QUALITÉ SUISSE Terra Natura Butterbrezel",
+"size": "Pro 70 g 100 g = 1.64",
+"price": 1.65,
+"date": "2026-12-27",
+"src": "statt"
+},
+{
+"store": "lidl",
 "title": "QUALITÉ SUISSE Terra Natura Tessinerbrot (Aktion nur im Tessin gültig)",
 "size": "Diese Aktion ist nur im Tessin gültig. Pro 400 g 100 g = 0.35",
 "price": 1.99,
@@ -24816,6 +24952,14 @@
 },
 {
 "store": "lidl",
+"title": "QUALITÉ SUISSE Weisskohl",
+"size": "Herkunft: Schweiz Pro kg",
+"price": 1.99,
+"date": "2026-12-27",
+"src": "statt"
+},
+{
+"store": "lidl",
 "title": "RAMA Zum Streichen Kochen & Backen",
 "size": "100% natürliche Zutaten Pro 400 g 100 g = 0.80",
 "price": 3.75,
@@ -24827,7 +24971,7 @@
 "title": "REAL THAI Kokosnussmilch",
 "size": "Classic, light Pro 250 ml 1 l = 7.56",
 "price": 2.49,
-"date": "2026-12-26",
+"date": "2026-12-27",
 "src": "statt"
 },
 {
@@ -24835,7 +24979,7 @@
 "title": "RED BULL Energy Drink",
 "size": "Pro 6 x 0,25 l 1 l = 3.99 Einzeldose = 1.49",
 "price": 8.89,
-"date": "2026-12-26",
+"date": "2026-12-27",
 "src": "statt"
 },
 {
@@ -24843,7 +24987,7 @@
 "title": "RICOLA Duopack",
 "size": "Ohne Zucker, diverse Sorten Pro 2 x 50 g",
 "price": 4.19,
-"date": "2026-12-26",
+"date": "2026-12-27",
 "src": "statt"
 },
 {
@@ -24907,7 +25051,15 @@
 "title": "SOLEVITA Multifruits",
 "size": "Pro 14 x 0.2 l 1 l = 1.18 Mit Lidl Plus noch mehr sparen",
 "price": 3.49,
-"date": "2026-12-26",
+"date": "2026-12-27",
+"src": "statt"
+},
+{
+"store": "lidl",
+"title": "Salatherzen Little Gem",
+"size": "Herkunft: Spanien Pro 6er Pack",
+"price": 2.49,
+"date": "2026-12-27",
 "src": "statt"
 },
 {
@@ -24922,8 +25074,8 @@
 "store": "lidl",
 "title": "Schweizer Bio Kartoffeln festkochend",
 "size": "Herkunft: Schweiz Pro 1 kg",
-"price": 3.19,
-"date": "2026-12-16",
+"price": 2.85,
+"date": "2026-12-27",
 "src": "statt"
 },
 {
@@ -24931,7 +25083,15 @@
 "title": "Schweizer Bio Rüebli Mix",
 "size": "Herkunft: Schweiz Pro 500 g 100 g = 0.32",
 "price": 2.39,
-"date": "2026-12-26",
+"date": "2026-12-27",
+"src": "statt"
+},
+{
+"store": "lidl",
+"title": "Schweizer Bio Suppengemüse",
+"size": "Herkunft: Schweiz Pro 500 g 100 g = 0.36",
+"price": 2.29,
+"date": "2026-12-27",
 "src": "statt"
 },
 {
@@ -24987,7 +25147,7 @@
 "title": "Tomaten Mix",
 "size": "Herkunft: Spanien, Marokko Pro 500 g 100 g = 0.40 Mit Lidl Plus noch mehr sparen",
 "price": 2.95,
-"date": "2026-12-16",
+"date": "2026-12-27",
 "src": "statt"
 },
 {
